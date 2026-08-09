@@ -1,0 +1,428 @@
+{
+  "repo": "claude-skills-vetted",
+  "version": "1.2.0",
+  "skill_count": 42,
+  "generated_note": "Structured index of all skills in this repo. compatibility: green = works fully in claude.ai chat, yellow = core guidance works but some sections need Claude Code, blue = Claude Code only.",
+  "skills": [
+    {
+      "name": "auth-implementation-patterns",
+      "description": "Master authentication and authorization patterns including JWT, OAuth2, session management, and RBAC to build secure, scalable access control systems. Use when implementing auth systems, securing APIs, or debugging security issues.",
+      "category": "Security",
+      "compatibility": "green",
+      "source_repo": "wshobson/agents",
+      "source_url": "https://github.com/wshobson/agents",
+      "license": "MIT",
+      "download": "downloads/auth-implementation-patterns.zip"
+    },
+    {
+      "name": "brainstorming",
+      "description": "\"You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user intent, requirements and design before implementation.\"",
+      "category": "Planning & workflow",
+      "compatibility": "green",
+      "source_repo": "obra/superpowers",
+      "source_url": "https://github.com/obra/superpowers",
+      "license": "MIT",
+      "download": "downloads/brainstorming.zip"
+    },
+    {
+      "name": "ci-cd-pipelines",
+      "description": "CI/CD pipeline design with GitHub Actions, GitLab CI, and Jenkins. Use when the user mentions CI/CD, continuous integration, continuous deployment, GitHub Actions, GitLab CI, Jenkins, Jenkinsfile, pipeline, workflow, build automation, reusable workflow, composite action, GitLab runner, pipeline secu",
+      "category": "DevOps / deployment",
+      "compatibility": "yellow",
+      "source_repo": "compufreq/claude-skills",
+      "source_url": "https://github.com/compufreq/claude-skills",
+      "license": "CC-BY-NC-SA-4.0",
+      "download": "downloads/ci-cd-pipelines.zip"
+    },
+    {
+      "name": "clip",
+      "description": "OpenAI's model connecting vision and language. Enables zero-shot image classification, image-text matching, and cross-modal retrieval. Trained on 400M image-text pairs. Use for image search, content moderation, or vision-language tasks without fine-tuning. Best for general-purpose image understandin",
+      "category": "AI/ML agent frameworks",
+      "compatibility": "green",
+      "source_repo": "Orchestra-Research/AI-Research-SKILLs",
+      "source_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
+      "license": "MIT",
+      "download": "downloads/clip.zip"
+    },
+    {
+      "name": "code-review-skill",
+      "description": "Provides comprehensive code review guidance for React 19, Vue 3, Angular 17+, Svelte 5, Rust, TypeScript, Java, Java 8, PHP, Ruby, Rails, Python, Django, FastAPI, Go, C#/.NET, Kotlin, Swift, NestJS, C/C++, Zig, CSS/Less/Sass, Qt, and more. Covers architecture review, performance review, security aud",
+      "category": "Engineering discipline",
+      "compatibility": "green",
+      "source_repo": "awesome-skills/code-review-skill",
+      "source_url": "https://github.com/awesome-skills/code-review-skill",
+      "license": "MIT",
+      "download": "downloads/code-review-skill.zip"
+    },
+    {
+      "name": "cover-letter-generator",
+      "description": "Create personalized, compelling cover letters from resume and job description",
+      "category": "Career / job search",
+      "compatibility": "green",
+      "source_repo": "Paramchoudhary/ResumeSkills",
+      "source_url": "https://github.com/Paramchoudhary/ResumeSkills",
+      "license": "MIT",
+      "download": "downloads/cover-letter-generator.zip"
+    },
+    {
+      "name": "crewai",
+      "description": "Multi-agent orchestration framework for autonomous AI collaboration. Use when building teams of specialized agents working together on complex tasks, when you need role-based agent collaboration with memory, or for production workflows requiring sequential/hierarchical execution. Built without LangC",
+      "category": "AI/ML agent frameworks",
+      "compatibility": "green",
+      "source_repo": "Orchestra-Research/AI-Research-SKILLs",
+      "source_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
+      "license": "MIT",
+      "download": "downloads/crewai.zip"
+    },
+    {
+      "name": "design-studio",
+      "description": "Produce thoughtful, high-fidelity design artifacts in HTML \u2014 landing pages, slide decks, interactive prototypes, animated videos, posters, wireframes, and visual explorations. Use whenever the user asks to design, mock up, prototype, visualize, storyboard, or explore UI options \u2014 including phrases l",
+      "category": "Design / frontend",
+      "compatibility": "green",
+      "source_repo": "jiji262/claude-design-skill",
+      "source_url": "https://github.com/jiji262/claude-design-skill",
+      "license": "MIT",
+      "download": "downloads/design-studio.zip"
+    },
+    {
+      "name": "docker",
+      "description": "Docker containerization best practices for building, securing, and deploying containers.",
+      "category": "Database / backend",
+      "compatibility": "green",
+      "source_repo": "Mindrally/skills",
+      "source_url": "https://github.com/Mindrally/skills",
+      "license": "Apache-2.0",
+      "download": "downloads/docker.zip"
+    },
+    {
+      "name": "dspy",
+      "description": "Build complex AI systems with declarative programming, optimize prompts automatically, create modular RAG systems and agents with DSPy - Stanford NLP's framework for systematic LM programming",
+      "category": "AI/ML agent frameworks",
+      "compatibility": "green",
+      "source_repo": "Orchestra-Research/AI-Research-SKILLs",
+      "source_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
+      "license": "MIT",
+      "download": "downloads/dspy.zip"
+    },
+    {
+      "name": "executing-plans",
+      "description": "Use when you have a written implementation plan to execute in a separate session with review checkpoints",
+      "category": "Planning & workflow",
+      "compatibility": "yellow",
+      "source_repo": "obra/superpowers",
+      "source_url": "https://github.com/obra/superpowers",
+      "license": "MIT",
+      "download": "downloads/executing-plans.zip"
+    },
+    {
+      "name": "instructor",
+      "description": "Extract structured data from LLM responses with Pydantic validation, retry failed extractions automatically, parse complex JSON with type safety, and stream partial results with Instructor - battle-tested structured output library",
+      "category": "AI/ML agent frameworks",
+      "compatibility": "green",
+      "source_repo": "Orchestra-Research/AI-Research-SKILLs",
+      "source_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
+      "license": "MIT",
+      "download": "downloads/instructor.zip"
+    },
+    {
+      "name": "interview-prep-generator",
+      "description": "Generate STAR stories, practice questions, and talking points from resume",
+      "category": "Interview / system design",
+      "compatibility": "green",
+      "source_repo": "Paramchoudhary/ResumeSkills",
+      "source_url": "https://github.com/Paramchoudhary/ResumeSkills",
+      "license": "MIT",
+      "download": "downloads/interview-prep-generator.zip"
+    },
+    {
+      "name": "langchain-agents",
+      "description": "Framework for building LLM-powered applications with agents, chains, and RAG. Supports multiple providers (OpenAI, Anthropic, Google), 500+ integrations, ReAct agents, tool calling, memory management, and vector store retrieval. Use for building chatbots, question-answering systems, autonomous agent",
+      "category": "AI/ML",
+      "compatibility": "green",
+      "source_repo": "Orchestra-Research/AI-Research-SKILLs",
+      "source_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
+      "license": "MIT",
+      "download": "downloads/langchain-agents.zip"
+    },
+    {
+      "name": "langsmith",
+      "description": "LLM observability platform for tracing, evaluation, and monitoring. Use when debugging LLM applications, evaluating model outputs against datasets, monitoring production systems, or building systematic testing pipelines for AI applications.",
+      "category": "AI/ML agent frameworks",
+      "compatibility": "green",
+      "source_repo": "Orchestra-Research/AI-Research-SKILLs",
+      "source_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
+      "license": "MIT",
+      "download": "downloads/langsmith.zip"
+    },
+    {
+      "name": "linkedin-profile-optimizer",
+      "description": "Optimize LinkedIn profile for searchability, recruiter visibility, and engagement",
+      "category": "Career / job search",
+      "compatibility": "green",
+      "source_repo": "Paramchoudhary/ResumeSkills",
+      "source_url": "https://github.com/Paramchoudhary/ResumeSkills",
+      "license": "MIT",
+      "download": "downloads/linkedin-profile-optimizer.zip"
+    },
+    {
+      "name": "llamaindex",
+      "description": "Data framework for building LLM applications with RAG. Specializes in document ingestion (300+ connectors), indexing, and querying. Features vector indices, query engines, agents, and multi-modal support. Use for document Q&A, chatbots, knowledge retrieval, or building RAG pipelines. Best for data-c",
+      "category": "AI/ML agent frameworks",
+      "compatibility": "green",
+      "source_repo": "Orchestra-Research/AI-Research-SKILLs",
+      "source_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
+      "license": "MIT",
+      "download": "downloads/llamaindex.zip"
+    },
+    {
+      "name": "mongodb-development",
+      "description": "MongoDB development guidelines with Payload CMS, Mongoose, aggregation pipelines, and TypeScript best practices.",
+      "category": "Database / backend",
+      "compatibility": "green",
+      "source_repo": "Mindrally/skills",
+      "source_url": "https://github.com/Mindrally/skills",
+      "license": "Apache-2.0",
+      "download": "downloads/mongodb-development.zip"
+    },
+    {
+      "name": "pinecone-rag",
+      "description": "Managed vector database for production AI applications. Fully managed, auto-scaling, with hybrid search (dense + sparse), metadata filtering, and namespaces. Low latency (<100ms p95). Use for production RAG, recommendation systems, or semantic search at scale. Best for serverless, managed infrastruc",
+      "category": "AI/ML",
+      "compatibility": "green",
+      "source_repo": "Orchestra-Research/AI-Research-SKILLs",
+      "source_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
+      "license": "MIT",
+      "download": "downloads/pinecone-rag.zip"
+    },
+    {
+      "name": "playwright",
+      "description": "Provides comprehensive guidance for Playwright testing including browser automation, test writing, page objects, and cross-browser testing. Use when the user asks about Playwright, needs to write E2E tests, automate browsers, or test web applications across browsers.",
+      "category": "Testing",
+      "compatibility": "green",
+      "source_repo": "full-stack-skills/testing-skills",
+      "source_url": "https://github.com/full-stack-skills/testing-skills",
+      "license": "Apache-2.0",
+      "download": "downloads/playwright.zip"
+    },
+    {
+      "name": "prisma-client-api",
+      "description": "Prisma Client API reference covering model queries, filters, operators, and client methods. Use when writing database queries, using CRUD operations, filtering data, or configuring Prisma Client. Triggers on \"prisma query\", \"findMany\", \"create\", \"update\", \"delete\", \"$transaction\".",
+      "category": "Database / backend",
+      "compatibility": "green",
+      "source_repo": "prisma/skills (official)",
+      "source_url": "https://github.com/prisma/skills",
+      "license": "MIT",
+      "download": "downloads/prisma-client-api.zip"
+    },
+    {
+      "name": "prisma-database-setup",
+      "description": "Guides for configuring Prisma with different database providers (PostgreSQL, MySQL, SQLite, MongoDB, etc.). Use when setting up a new project, changing databases, or troubleshooting connection issues. Triggers on \"configure postgres\", \"connect to mysql\", \"setup mongodb\", \"sqlite setup\".",
+      "category": "Database / backend",
+      "compatibility": "green",
+      "source_repo": "prisma/skills (official)",
+      "source_url": "https://github.com/prisma/skills",
+      "license": "MIT",
+      "download": "downloads/prisma-database-setup.zip"
+    },
+    {
+      "name": "pytest",
+      "description": "Provides comprehensive guidance for pytest testing framework including test writing, fixtures, parametrization, mocking, and plugins. Use when the user asks about pytest, needs to write Python tests, use pytest fixtures, or configure pytest for Python projects.",
+      "category": "Testing",
+      "compatibility": "green",
+      "source_repo": "full-stack-skills/testing-skills",
+      "source_url": "https://github.com/full-stack-skills/testing-skills",
+      "license": "Apache-2.0",
+      "download": "downloads/pytest.zip"
+    },
+    {
+      "name": "receiving-code-review",
+      "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind implementation",
+      "category": "Planning & workflow",
+      "compatibility": "green",
+      "source_repo": "obra/superpowers",
+      "source_url": "https://github.com/obra/superpowers",
+      "license": "MIT",
+      "download": "downloads/receiving-code-review.zip"
+    },
+    {
+      "name": "requesting-code-review",
+      "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements",
+      "category": "Planning & workflow",
+      "compatibility": "yellow",
+      "source_repo": "obra/superpowers",
+      "source_url": "https://github.com/obra/superpowers",
+      "license": "MIT",
+      "download": "downloads/requesting-code-review.zip"
+    },
+    {
+      "name": "resume-ats-optimizer",
+      "description": "Optimize resumes for Applicant Tracking Systems, check ATS compatibility, and analyze keyword match",
+      "category": "Career / job search",
+      "compatibility": "green",
+      "source_repo": "Paramchoudhary/ResumeSkills",
+      "source_url": "https://github.com/Paramchoudhary/ResumeSkills",
+      "license": "MIT",
+      "download": "downloads/resume-ats-optimizer.zip"
+    },
+    {
+      "name": "resume-bullet-writer",
+      "description": "Transform weak resume bullets into achievement-focused statements with metrics and impact",
+      "category": "Interview / system design",
+      "compatibility": "green",
+      "source_repo": "Paramchoudhary/ResumeSkills",
+      "source_url": "https://github.com/Paramchoudhary/ResumeSkills",
+      "license": "MIT",
+      "download": "downloads/resume-bullet-writer.zip"
+    },
+    {
+      "name": "resume-formatter",
+      "description": "Ensure ATS-friendly formatting and create clean scannable layouts",
+      "category": "Career / job search",
+      "compatibility": "green",
+      "source_repo": "Paramchoudhary/ResumeSkills",
+      "source_url": "https://github.com/Paramchoudhary/ResumeSkills",
+      "license": "MIT",
+      "download": "downloads/resume-formatter.zip"
+    },
+    {
+      "name": "resume-tailor",
+      "description": "Customize resume for specific job postings while maintaining truthfulness",
+      "category": "Career / job search",
+      "compatibility": "green",
+      "source_repo": "Paramchoudhary/ResumeSkills",
+      "source_url": "https://github.com/Paramchoudhary/ResumeSkills",
+      "license": "MIT",
+      "download": "downloads/resume-tailor.zip"
+    },
+    {
+      "name": "secrets-management",
+      "description": "Implement secure secrets management for CI/CD pipelines using Vault, AWS Secrets Manager, or native platform solutions. Use when handling sensitive credentials, rotating secrets, or securing CI/CD environments.",
+      "category": "Security",
+      "compatibility": "green",
+      "source_repo": "wshobson/agents",
+      "source_url": "https://github.com/wshobson/agents",
+      "license": "MIT",
+      "download": "downloads/secrets-management.zip"
+    },
+    {
+      "name": "supabase-development",
+      "description": "Supabase development guidelines for database, authentication, real-time subscriptions, and Edge Functions.",
+      "category": "Database / backend",
+      "compatibility": "green",
+      "source_repo": "Mindrally/skills",
+      "source_url": "https://github.com/Mindrally/skills",
+      "license": "Apache-2.0",
+      "download": "downloads/supabase-development.zip"
+    },
+    {
+      "name": "system-design",
+      "description": "Expert system design coach for architecture and interviews. Use when the user says \"system design\", \"design [a system]\", \"HLD\", \"LLD\", \"high-level design\", \"low-level design\", \"distributed systems\", \"consistent hashing\", \"CAP theorem\", \"caching strategy\", \"load balancing\", \"database sharding\", \"desi",
+      "category": "Interview / system design",
+      "compatibility": "green",
+      "source_repo": "git-akki/system-design-skill",
+      "source_url": "https://github.com/git-akki/system-design-skill",
+      "license": "MIT",
+      "download": "downloads/system-design.zip"
+    },
+    {
+      "name": "systematic-debugging",
+      "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+      "category": "Engineering discipline",
+      "compatibility": "green",
+      "source_repo": "obra/superpowers",
+      "source_url": "https://github.com/obra/superpowers",
+      "license": "MIT",
+      "download": "downloads/systematic-debugging.zip"
+    },
+    {
+      "name": "tech-resume-optimizer",
+      "description": "Optimize resumes for software engineering, PM, and technical roles",
+      "category": "Interview / system design",
+      "compatibility": "green",
+      "source_repo": "Paramchoudhary/ResumeSkills",
+      "source_url": "https://github.com/Paramchoudhary/ResumeSkills",
+      "license": "MIT",
+      "download": "downloads/tech-resume-optimizer.zip"
+    },
+    {
+      "name": "test-driven-development",
+      "description": "Use when implementing any feature or bugfix, before writing implementation code",
+      "category": "Engineering discipline",
+      "compatibility": "green",
+      "source_repo": "obra/superpowers",
+      "source_url": "https://github.com/obra/superpowers",
+      "license": "MIT",
+      "download": "downloads/test-driven-development.zip"
+    },
+    {
+      "name": "vercel-react-best-practices",
+      "description": "React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on tasks involving React components, Next.js pages, data fetching, bundle optimization,",
+      "category": "Design / frontend",
+      "compatibility": "green",
+      "source_repo": "vercel-labs/agent-skills",
+      "source_url": "https://github.com/vercel-labs/agent-skills",
+      "license": "MIT",
+      "download": "downloads/vercel-react-best-practices.zip"
+    },
+    {
+      "name": "verification-before-completion",
+      "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always",
+      "category": "Engineering discipline",
+      "compatibility": "green",
+      "source_repo": "obra/superpowers",
+      "source_url": "https://github.com/obra/superpowers",
+      "license": "MIT",
+      "download": "downloads/verification-before-completion.zip"
+    },
+    {
+      "name": "vitest",
+      "description": "Provides comprehensive guidance for Vitest testing framework including fast test execution, Vite integration, component testing, mocking, and configuration. Use when the user asks about Vitest, needs to write fast unit tests, test Vue/React components, or configure Vitest with Vite projects.",
+      "category": "Testing",
+      "compatibility": "green",
+      "source_repo": "full-stack-skills/testing-skills",
+      "source_url": "https://github.com/full-stack-skills/testing-skills",
+      "license": "Apache-2.0",
+      "download": "downloads/vitest.zip"
+    },
+    {
+      "name": "web-design-guidelines",
+      "description": "Review UI code for Web Interface Guidelines compliance. Use when asked to \"review my UI\", \"check accessibility\", \"audit design\", \"review UX\", or \"check my site against best practices\".",
+      "category": "Design / frontend",
+      "compatibility": "green",
+      "source_repo": "vercel-labs/agent-skills",
+      "source_url": "https://github.com/vercel-labs/agent-skills",
+      "license": "MIT",
+      "download": "downloads/web-design-guidelines.zip"
+    },
+    {
+      "name": "whisper",
+      "description": "OpenAI's general-purpose speech recognition model. Supports 99 languages, transcription, translation to English, and language identification. Six model sizes from tiny (39M params) to large (1550M params). Use for speech-to-text, podcast transcription, or multilingual audio processing. Best for robu",
+      "category": "AI/ML agent frameworks",
+      "compatibility": "green",
+      "source_repo": "Orchestra-Research/AI-Research-SKILLs",
+      "source_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
+      "license": "MIT",
+      "download": "downloads/whisper.zip"
+    },
+    {
+      "name": "writing-plans",
+      "description": "Use when you have a spec or requirements for a multi-step task, before touching code",
+      "category": "Planning & workflow",
+      "compatibility": "yellow",
+      "source_repo": "obra/superpowers",
+      "source_url": "https://github.com/obra/superpowers",
+      "license": "MIT",
+      "download": "downloads/writing-plans.zip"
+    },
+    {
+      "name": "writing-skills",
+      "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment",
+      "category": "Planning & workflow",
+      "compatibility": "yellow",
+      "source_repo": "obra/superpowers",
+      "source_url": "https://github.com/obra/superpowers",
+      "license": "MIT",
+      "download": "downloads/writing-skills.zip"
+    }
+  ]
+}

@@ -9,7 +9,11 @@
 
 A curated, **tested** collection of Claude Skills — vetted, trimmed, and confirmed to work in **claude.ai chat** (not just Claude Code).
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the vetting checklist, [SECURITY.md](SECURITY.md) for how we handle unsafe skills, and [CHANGELOG.md](CHANGELOG.md) for version history.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the vetting checklist, [SECURITY.md](SECURITY.md) for how we handle unsafe skills, [FAQ.md](FAQ.md) for common questions, and [CHANGELOG.md](CHANGELOG.md) for version history.
+
+A machine-readable index of every skill — name, description, category, compatibility, license, source — is available in [`catalog.json`](catalog.json).
+
+**Using Claude Code instead of claude.ai?** Run `./scripts/install-claude-code.sh --list` to see everything, or `./scripts/install-claude-code.sh <name>` to install specific skills straight into `~/.claude/skills/`.
 
 ## Contents
 

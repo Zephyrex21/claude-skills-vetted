@@ -126,3 +126,17 @@ jobs:
             fi
           done
           exit $fail
+
+      - name: Check catalog.json includes every skill
+        run: |
+          fail=0
+          if [ -f catalog.json ]; then
+            for dir in skills/*/; do
+              name=$(basename "$dir")
+              if ! python3 -c "import json,sys; d=json.load(open('catalog.json')); sys.exit(0 if any(s['name']=='$name' for s in d['skills']) else 1)"; then
+                echo "::error::skills/$name is missing from catalog.json"
+                fail=1
+              fi
+            done
+          fi
+          exit $fail
