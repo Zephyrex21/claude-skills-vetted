@@ -1,7 +1,7 @@
 # SkillVault
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
-![Skills](https://img.shields.io/badge/skills-14-brightgreen.svg)
+![Skills](https://img.shields.io/badge/skills-42-brightgreen.svg)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-orange.svg)
 ![Maintained](https://img.shields.io/badge/maintained-yes-success.svg)
 
@@ -11,7 +11,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the vetting checklist, [SECURITY.md](
 
 ## Why this exists
 
-Most "awesome-claude-skills" lists are raw link dumps. A Snyk security audit of ~4,000 skills found 36% had at least one security flaw and 76 were confirmed malicious. Separately, a lot of skills are written for **Claude Code specifically** — they lean on subagent dispatch, persistent local git state, or CLI tools like `gh` — and silently do nothing in claude.ai's web/mobile chat interface, where the sandbox resets between sessions.
+Most "awesome-claude-skills" lists are raw link dumps. A [Snyk security audit of ~4,000 skills](https://github.com/obviousworks/Claude-AI-skills-collection-2026) found 36% had at least one security flaw and 76 were confirmed malicious. Separately, a lot of skills are written for **Claude Code specifically** — they lean on subagent dispatch, persistent local git state, or CLI tools like `gh` — and silently do nothing in claude.ai's web/mobile chat interface, where the sandbox resets between sessions.
 
 This repo exists to fix both problems:
 - Every skill here has been **read in full**, not just linked.
@@ -74,6 +74,64 @@ This repo exists to fix both problems:
 |---|---|---|---|---|
 | [`ci-cd-pipelines`](skills/ci-cd-pipelines) | 🟡 | GitHub Actions/GitLab CI/Jenkins pipeline design, security, secrets management. *Note: upstream SKILL.md references a `scripts/generate_pipeline.py` helper that doesn't actually exist in the source repo — guidance and templates work, that one script doesn't.* | [compufreq/claude-skills](https://github.com/compufreq/claude-skills) | **CC BY-NC-SA 4.0** (Alaa Alhorani) — ⚠️ non-commercial, share-alike, attribution required |
 
+## Planning & workflow (from obra/superpowers)
+
+| Skill | Compat | What it does | Source | License |
+|---|---|---|---|---|
+| [`brainstorming`](skills/brainstorming) | 🟢 | Structured idea generation before committing to an approach | [obra/superpowers](https://github.com/obra/superpowers) | MIT |
+| [`receiving-code-review`](skills/receiving-code-review) | 🟢 | How to actually process and act on review feedback instead of just reacting to it | [obra/superpowers](https://github.com/obra/superpowers) | MIT |
+| [`writing-plans`](skills/writing-plans) | 🟡 | Structured technical planning before implementation. *Some sections reference subagent dispatch/worktrees — core planning guidance still applies solo.* | [obra/superpowers](https://github.com/obra/superpowers) | MIT |
+| [`executing-plans`](skills/executing-plans) | 🟡 | Disciplined execution of a written plan, checkpoint by checkpoint. *References subagents/worktrees in places — usable single-threaded.* | [obra/superpowers](https://github.com/obra/superpowers) | MIT |
+| [`requesting-code-review`](skills/requesting-code-review) | 🟡 | How to frame a review request so you get useful feedback. *Some subagent-dispatch content doesn't apply in chat.* | [obra/superpowers](https://github.com/obra/superpowers) | MIT |
+| [`writing-skills`](skills/writing-skills) | 🟡 | Meta-skill: how to write a good SKILL.md yourself. *Long (679 lines), some subagent-specific sections.* | [obra/superpowers](https://github.com/obra/superpowers) | MIT |
+
+## AI/ML — agent frameworks & tooling
+
+| Skill | Compat | What it does | Source | License |
+|---|---|---|---|---|
+| [`llamaindex`](skills/llamaindex) | 🟢 | Data framework for RAG — 300+ ingestion connectors, indexing, query engines | [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | MIT |
+| [`crewai`](skills/crewai) | 🟢 | Multi-agent orchestration — role-based agent teams, sequential/hierarchical workflows | [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | MIT |
+| [`whisper`](skills/whisper) | 🟢 | OpenAI's speech-to-text model — 99 languages, transcription, translation | [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | MIT |
+| [`clip`](skills/clip) | 🟢 | Vision-language model — zero-shot image classification, image-text matching | [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | MIT |
+| [`instructor`](skills/instructor) | 🟢 | Structured, type-safe data extraction from LLM outputs with Pydantic validation | [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | MIT |
+| [`dspy`](skills/dspy) | 🟢 | Declarative LM programming — automatic prompt optimization, modular RAG/agent pipelines | [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | MIT |
+| [`langsmith`](skills/langsmith) | 🟢 | LLM observability — tracing, evaluation, production monitoring | [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | MIT |
+
+## Career / job search (additional)
+
+| Skill | Compat | What it does | Source | License |
+|---|---|---|---|---|
+| [`linkedin-profile-optimizer`](skills/linkedin-profile-optimizer) | 🟢 | Optimize LinkedIn for recruiter search visibility and engagement | [Paramchoudhary/ResumeSkills](https://github.com/Paramchoudhary/ResumeSkills) | MIT |
+| [`cover-letter-generator`](skills/cover-letter-generator) | 🟢 | Personalized cover letters from resume + job description | [Paramchoudhary/ResumeSkills](https://github.com/Paramchoudhary/ResumeSkills) | MIT |
+| [`resume-tailor`](skills/resume-tailor) | 🟢 | Customize resume per job posting while staying truthful | [Paramchoudhary/ResumeSkills](https://github.com/Paramchoudhary/ResumeSkills) | MIT |
+| [`resume-ats-optimizer`](skills/resume-ats-optimizer) | 🟢 | ATS compatibility check + keyword match analysis | [Paramchoudhary/ResumeSkills](https://github.com/Paramchoudhary/ResumeSkills) | MIT |
+| [`resume-formatter`](skills/resume-formatter) | 🟢 | ATS-friendly formatting, clean scannable layouts | [Paramchoudhary/ResumeSkills](https://github.com/Paramchoudhary/ResumeSkills) | MIT |
+
+## Testing
+
+| Skill | Compat | What it does | Source | License |
+|---|---|---|---|---|
+| [`vitest`](skills/vitest) | 🟢 | Vitest framework — fast unit tests, Vite integration, component testing, mocking | [full-stack-skills/testing-skills](https://github.com/full-stack-skills/testing-skills) | Apache-2.0 |
+| [`pytest`](skills/pytest) | 🟢 | pytest framework — fixtures, parametrization, mocking, plugins | [full-stack-skills/testing-skills](https://github.com/full-stack-skills/testing-skills) | Apache-2.0 |
+| [`playwright`](skills/playwright) | 🟢 | Cross-browser E2E testing — browser automation, page objects | [full-stack-skills/testing-skills](https://github.com/full-stack-skills/testing-skills) | Apache-2.0 |
+
+## Database / backend
+
+| Skill | Compat | What it does | Source | License |
+|---|---|---|---|---|
+| [`docker`](skills/docker) | 🟢 | Container build/security/deployment best practices | [Mindrally/skills](https://github.com/Mindrally/skills) | Apache-2.0 |
+| [`mongodb-development`](skills/mongodb-development) | 🟢 | MongoDB with Mongoose, aggregation pipelines, TypeScript patterns | [Mindrally/skills](https://github.com/Mindrally/skills) | Apache-2.0 |
+| [`supabase-development`](skills/supabase-development) | 🟢 | Supabase database, auth, real-time subscriptions, Edge Functions | [Mindrally/skills](https://github.com/Mindrally/skills) | Apache-2.0 |
+| [`prisma-client-api`](skills/prisma-client-api) | 🟢 | Prisma Client query API — CRUD, transactions, raw SQL (targets Prisma 7.9.x) | [prisma/skills](https://github.com/prisma/skills) (official) | MIT |
+| [`prisma-database-setup`](skills/prisma-database-setup) | 🟢 | Configuring Prisma across PostgreSQL/MySQL/SQLite/MongoDB providers | [prisma/skills](https://github.com/prisma/skills) (official) | MIT |
+
+## Security
+
+| Skill | Compat | What it does | Source | License |
+|---|---|---|---|---|
+| [`auth-implementation-patterns`](skills/auth-implementation-patterns) | 🟢 | JWT, OAuth2, session management, RBAC — secure auth system design | [wshobson/agents](https://github.com/wshobson/agents) | MIT |
+| [`secrets-management`](skills/secrets-management) | 🟢 | Secure secrets handling in CI/CD — Vault, AWS Secrets Manager, platform-native | [wshobson/agents](https://github.com/wshobson/agents) | MIT |
+
 ---
 
 ## What we deliberately left out
@@ -82,6 +140,12 @@ This repo exists to fix both problems:
 - **Most GitHub PR-review skills** (`aidankinzett/claude-git-pr-skill`, `SpillwaveSolutions/pr-reviewer-skill`, `maddevsio/ai-review-skill`) — all require an authenticated local `gh` CLI.
 - **`career-ops` and its forks** — need Playwright browser automation and persistent local application-tracking state.
 - **Most "MERN stack" skill searches** — turned out to be course/roadmap content, not actual Skills.
+- **The rest of `obra/superpowers`** (`using-superpowers`, `finishing-a-development-branch`, `dispatching-parallel-agents`, `subagent-driven-development`, `using-git-worktrees`) — either meta-skills whose only job is invoking other skills, or too deeply built around Claude Code's subagent/worktree model to be honestly labeled 🟢 or even 🟡.
+- **~90 skills in `Orchestra-Research/AI-Research-SKILLs`** covering distributed training, fine-tuning (LoRA/QLoRA), quantization, and mechanistic interpretability — genuinely excellent if you're training or fine-tuning your own models, but not relevant to building applications on top of hosted LLM APIs, which is what this repo's audience is actually doing.
+- **~16 unused skills in `Paramchoudhary/ResumeSkills`** (academic-cv-builder, executive-resume-writer, offer-comparison-analyzer, salary-negotiation-prep, reference-list-builder, career-changer-translator, etc.) — aimed at later-career or post-offer stages, not the active-application stage this repo targets.
+- **6 of 9 skills in `full-stack-skills/testing-skills`** (jest, junit, cypress, selenium, appium, detox) — overlap with what's already covered (Vitest > Jest for modern Vite projects), or target Java/mobile-native stacks outside this repo's web/AI focus.
+- **Jest and Cypress specifically** — kept only Vitest and Playwright since they're the more current choice for Vite-based projects and cross-browser E2E respectively; including near-duplicate frameworks doesn't add real value.
+- **~230 of 240+ skills in `Mindrally/skills`** — a converted-from-Cursor-rules mega-repo covering Kubernetes, Terraform, every cloud provider, every ORM, every testing framework. Only pulled Docker/MongoDB/Supabase since those match this repo's actual stack; the rest is enterprise-infra territory (Kubernetes, multi-cloud IaC) outside scope.
 
 ## Contributing
 

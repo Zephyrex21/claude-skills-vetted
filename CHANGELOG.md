@@ -4,6 +4,43 @@ All notable changes to this repo are tracked here. Format loosely follows [Keep 
 
 ## [Unreleased]
 
+## [1.2.0] — 2026-08-09
+
+### Added — 10 new skills (32 → 42)
+
+**Testing** (full-stack-skills/testing-skills, Apache-2.0)
+- `vitest`, `pytest`, `playwright` — 🟢. Selected 3 of 9 available (skipped jest/junit/cypress/selenium/appium/detox as redundant or off-stack)
+
+**Database / backend**
+- `docker`, `mongodb-development`, `supabase-development` (Mindrally/skills, Apache-2.0) — 🟢. Selected 3 of 240+ available in that repo, scoped to this repo's actual stack
+- `prisma-client-api`, `prisma-database-setup` (prisma/skills — **official Prisma org repo**, MIT) — 🟢. Targets Prisma 7.9.x/7.6.x
+
+**Security**
+- `auth-implementation-patterns`, `secrets-management` (wshobson/agents, MIT, 38.6K★ upstream) — 🟢
+
+### Notes
+- All frontmatter on these 10 was already compliant — no stripping needed this round
+- Repo skill count corrected: earlier version undercounted by not merging the original 14 into the working tree before packaging batch 2
+
+## [1.1.0] — 2026-08-09
+
+### Added — 18 new skills (14 → 32)
+
+**Planning & workflow** (obra/superpowers, MIT)
+- `brainstorming`, `receiving-code-review` — 🟢 fully self-contained
+- `writing-plans`, `executing-plans`, `requesting-code-review`, `writing-skills` — 🟡 core guidance works, some sections reference subagent dispatch/worktrees
+
+**AI/ML agent frameworks & tooling** (Orchestra-Research/AI-Research-SKILLs, MIT)
+- `llamaindex`, `crewai`, `whisper`, `clip`, `instructor`, `dspy`, `langsmith`
+- Selected from a much larger 100+ skill repo — deliberately excluded distributed training, fine-tuning, and quantization skills as out of scope for API-based app development
+
+**Career / job search** (Paramchoudhary/ResumeSkills, MIT)
+- `linkedin-profile-optimizer`, `cover-letter-generator`, `resume-tailor`, `resume-ats-optimizer`, `resume-formatter`
+
+### Notes
+- All AI-Research-SKILLs entries had non-compliant frontmatter (`version`, `author`, `tags`, `dependencies`) — stripped to match claude.ai's allowed field list, same fix as `pinecone-rag`/`langchain-agents` in v1.0.0
+- Two skills had `name` fields mismatched to their folder names (`crewai-multi-agent`, `langsmith-observability`) — corrected
+
 ## [1.0.0] — 2026-08-09
 
 ### Added
