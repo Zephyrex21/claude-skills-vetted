@@ -1,10 +1,17 @@
 # SkillVault
 
+![License](https://img.shields.io/badge/license-MIT-blue.svg)
+![Skills](https://img.shields.io/badge/skills-14-brightgreen.svg)
+![PRs Welcome](https://img.shields.io/badge/PRs-welcome-orange.svg)
+![Maintained](https://img.shields.io/badge/maintained-yes-success.svg)
+
 A curated, **tested** collection of Claude Skills — vetted, trimmed, and confirmed to work in **claude.ai chat** (not just Claude Code).
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the vetting checklist, [SECURITY.md](SECURITY.md) for how we handle unsafe skills, and [CHANGELOG.md](CHANGELOG.md) for version history.
 
 ## Why this exists
 
-Most "awesome-claude-skills" lists are raw link dumps. A [Snyk security audit of ~4,000 skills](https://github.com/obviousworks/Claude-AI-skills-collection-2026) found 36% had at least one security flaw and 76 were confirmed malicious. Separately, a lot of skills are written for **Claude Code specifically** — they lean on subagent dispatch, persistent local git state, or CLI tools like `gh` — and silently do nothing in claude.ai's web/mobile chat interface, where the sandbox resets between sessions.
+Most "awesome-claude-skills" lists are raw link dumps. A Snyk security audit of ~4,000 skills found 36% had at least one security flaw and 76 were confirmed malicious. Separately, a lot of skills are written for **Claude Code specifically** — they lean on subagent dispatch, persistent local git state, or CLI tools like `gh` — and silently do nothing in claude.ai's web/mobile chat interface, where the sandbox resets between sessions.
 
 This repo exists to fix both problems:
 - Every skill here has been **read in full**, not just linked.
