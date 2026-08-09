@@ -3,11 +3,22 @@
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Skills](https://img.shields.io/badge/skills-42-brightgreen.svg)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-orange.svg)
-![Maintained](https://img.shields.io/badge/maintained-yes-success.svg)
+![Validate Skills](https://github.com/Zephyrex21/claude-skills-vetted/actions/workflows/validate-skills.yml/badge.svg)
+![Stars](https://img.shields.io/github/stars/Zephyrex21/claude-skills-vetted?style=flat)
+![Last Commit](https://img.shields.io/github/last-commit/Zephyrex21/claude-skills-vetted)
 
 A curated, **tested** collection of Claude Skills — vetted, trimmed, and confirmed to work in **claude.ai chat** (not just Claude Code).
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the vetting checklist, [SECURITY.md](SECURITY.md) for how we handle unsafe skills, and [CHANGELOG.md](CHANGELOG.md) for version history.
+
+## Contents
+
+- [Why this exists](#why-this-exists) · [How to use a skill](#how-to-use-a-skill) · [Compatibility legend](#compatibility-legend)
+- [Engineering discipline](#engineering-discipline) · [Planning & workflow](#planning--workflow-from-obrasuperpowers)
+- [Interview / system design](#interview--system-design) · [Career / job search](#career--job-search-additional)
+- [Design / frontend](#design--frontend) · [AI/ML](#aiml) · [AI/ML — agent frameworks & tooling](#aiml--agent-frameworks--tooling)
+- [Testing](#testing) · [Database / backend](#database--backend) · [Security](#security) · [DevOps / deployment](#devops--deployment)
+- [What we left out](#what-we-deliberately-left-out) · [Contributing](#contributing) · [License](#license)
 
 ## Why this exists
 
