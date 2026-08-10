@@ -10,6 +10,7 @@ on:
     paths:
       - 'skills/**'
       - 'downloads/**'
+  workflow_dispatch: {}
 
 jobs:
   validate:
