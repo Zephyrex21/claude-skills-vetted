@@ -1,7 +1,7 @@
 # SkillVault
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
-![Skills](https://img.shields.io/badge/skills-42-brightgreen.svg)
+![Skills](https://img.shields.io/badge/skills-43-brightgreen.svg)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-orange.svg)
 ![Validate Skills](https://github.com/Zephyrex21/claude-skills-vetted/actions/workflows/validate-skills.yml/badge.svg)
 ![Stars](https://img.shields.io/github/stars/Zephyrex21/claude-skills-vetted?style=flat)
@@ -121,6 +121,7 @@ This repo exists to fix both problems:
 | [`resume-tailor`](skills/resume-tailor) | 🟢 | Customize resume per job posting while staying truthful | [Paramchoudhary/ResumeSkills](https://github.com/Paramchoudhary/ResumeSkills) | MIT |
 | [`resume-ats-optimizer`](skills/resume-ats-optimizer) | 🟢 | ATS compatibility check + keyword match analysis | [Paramchoudhary/ResumeSkills](https://github.com/Paramchoudhary/ResumeSkills) | MIT |
 | [`resume-formatter`](skills/resume-formatter) | 🟢 | ATS-friendly formatting, clean scannable layouts | [Paramchoudhary/ResumeSkills](https://github.com/Paramchoudhary/ResumeSkills) | MIT |
+| [`salary-research`](skills/salary-research) | 🟡 | Compare advertised pay ranges, separating minimum-only offers and duplicates. Optional local Python helper. | [Jobs API](https://github.com/thejobsapi/skills/tree/main/skills/salary-research) | MIT |
 
 ## Testing
 

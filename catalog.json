@@ -1,7 +1,7 @@
 {
   "repo": "claude-skills-vetted",
   "version": "1.2.0",
-  "skill_count": 42,
+  "skill_count": 43,
   "generated_note": "Structured index of all skills in this repo. compatibility: green = works fully in claude.ai chat, yellow = core guidance works but some sections need Claude Code, blue = Claude Code only.",
   "skills": [
     {
@@ -293,6 +293,16 @@
       "source_url": "https://github.com/Paramchoudhary/ResumeSkills",
       "license": "MIT",
       "download": "downloads/resume-tailor.zip"
+    },
+    {
+      "name": "salary-research",
+      "description": "Compare advertised pay ranges from supplied job postings by country, currency and pay period.",
+      "category": "Career / job search",
+      "compatibility": "yellow",
+      "source_repo": "thejobsapi/skills",
+      "source_url": "https://github.com/thejobsapi/skills/tree/main/skills/salary-research",
+      "license": "MIT",
+      "download": "downloads/salary-research.zip"
     },
     {
       "name": "secrets-management",
