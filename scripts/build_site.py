@@ -23,7 +23,7 @@ catalog = (root / "catalog.json").read_bytes()
 (target / "catalog.json").write_bytes(catalog)
 catalog_name = write_hashed("catalog.json", catalog)
 html = (root / "site" / "index.html").read_text(encoding="utf-8")
-for asset in ("theme.js", "styles.css", "app.js", "vault.js"):
+for asset in ("theme.js", "styles.css", "app.js"):
     content = (root / "site" / asset).read_bytes()
     if asset == "app.js":
         content = content.replace(b"fetch('./catalog.json')", f"fetch('./{catalog_name}')".encode())

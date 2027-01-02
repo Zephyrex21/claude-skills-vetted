@@ -64,7 +64,7 @@ function updateTheme(theme) {
   byId('theme-toggle').setAttribute('aria-label','Switch to '+target+' theme');
   byId('theme-label').textContent=target==='light'?'Light':'Dark';
   byId('theme-label').dataset.mode=target;
-  document.querySelector('meta[name="theme-color"]').content=theme==='dark'?'#0a0d13':'#f6f8fa';
+  document.querySelector('meta[name="theme-color"]').content=theme==='dark'?'#100d18':'#faf8fc';
   try {localStorage.setItem('skillvault-theme',theme);} catch (_) {}
   window.dispatchEvent(new Event('skillvault-theme'));
 }
