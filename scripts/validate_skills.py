@@ -12,6 +12,9 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 ALLOWED = {'name', 'description', 'license', 'compatibility', 'metadata', 'allowed-tools'}
 NAME = re.compile(r'[a-z0-9]+(?:-[a-z0-9]+)*\Z')
+# Windows reserves device names even with an extension, e.g. AUX.md.
+WINDOWS_DEVICE = re.compile(r'(?:CON|PRN|AUX|NUL|(?:COM|LPT)[1-9¹²³])', re.I | re.ASCII)
+WINDOWS_INVALID = re.compile(r'[<>"|?*\x00-\x1f]')
 MAX_TOTAL = 32 * 1024 * 1024
 MAX_ENTRIES = 1000
 SECRET = re.compile(rb'(?:gh[pousr]_[A-Za-z0-9]{36,}|-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----)')
@@ -71,6 +74,11 @@ def check_archive(zip_path, folder):
             require(clean and not path.is_absolute() and '\\' not in name and ':' not in name
                     and all(p not in ('', '.', '..') for p in clean.split('/')),
                     f'{zip_path.name}: unsafe archive path {name!r}')
+            for part in path.parts:
+                stem = part.partition('.')[0].rstrip(' ')
+                require(not WINDOWS_DEVICE.fullmatch(stem) and not WINDOWS_INVALID.search(part)
+                        and not part.endswith((' ', '.')),
+                        f'{zip_path.name}: incompatible Windows path component {part!r}')
             require(not stat.S_ISLNK(info.external_attr >> 16) and not info.flag_bits & 1,
                     f'{zip_path.name}: symlink or encrypted entry')
             require(clean.casefold() not in seen, f'{zip_path.name}: duplicate/case-colliding entry {name}')
