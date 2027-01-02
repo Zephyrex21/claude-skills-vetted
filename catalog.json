@@ -1,9 +1,28 @@
 {
   "repo": "claude-skills-vetted",
-  "version": "1.4.0",
-  "skill_count": 60,
+  "version": "1.5.0",
+  "skill_count": 80,
   "generated_note": "Claude labels are guidance-based classifications; new source-screened previews have not completed runtime or full manual reviews. Codex and Antigravity are format-validated only.",
   "skills": [
+    {
+      "name": "api-design-principles",
+      "description": "Master REST and GraphQL API design principles to build intuitive, scalable, and maintainable APIs that delight developers. Use when designing new APIs, reviewing API specifications, or establishing API design standards.",
+      "category": "Database / backend",
+      "compatibility": "yellow",
+      "source_repo": "wshobson/agents",
+      "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/backend-development/skills/api-design-principles",
+      "license": "MIT",
+      "download": "downloads/api-design-principles.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "source_path": "plugins/backend-development/skills/api-design-principles",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "1.5.0"
+    },
     {
       "name": "auth-implementation-patterns",
       "description": "Master authentication and authorization patterns including JWT, OAuth2, session management, and RBAC to build secure, scalable access control systems. Use when implementing auth systems, securing APIs, or debugging security issues.",
@@ -45,6 +64,25 @@
         "codex": "format-validated",
         "antigravity": "format-validated"
       }
+    },
+    {
+      "name": "cli-creator",
+      "description": "Build a composable CLI for Codex from API docs, an OpenAPI spec, existing curl examples, an SDK, a web app, an admin tool, or a local script. Use when the user wants Codex to create a command-line tool that can run from any repo, expose composable read/write commands, return stable JSON, manage auth, and pair with a companion skill.",
+      "category": "Engineering discipline",
+      "compatibility": "blue",
+      "source_repo": "openai/skills",
+      "source_url": "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/cli-creator",
+      "license": "Apache-2.0",
+      "download": "downloads/cli-creator.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_path": "skills/.curated/cli-creator",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "1.5.0"
     },
     {
       "name": "clip",
@@ -145,6 +183,25 @@
       }
     },
     {
+      "name": "durable-objects",
+      "description": "Build, debug, or review Cloudflare Durable Objects code for persistent state and coordination.",
+      "category": "DevOps / deployment",
+      "compatibility": "yellow",
+      "source_repo": "cloudflare/skills",
+      "source_url": "https://github.com/cloudflare/skills/tree/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/durable-objects",
+      "license": "Apache-2.0",
+      "download": "downloads/durable-objects.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+      "source_path": "skills/durable-objects",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "1.5.0"
+    },
+    {
       "name": "executing-plans",
       "description": "Use when you have a written implementation plan to execute in a separate session with review checkpoints",
       "category": "Planning & workflow",
@@ -157,6 +214,25 @@
         "codex": "format-validated",
         "antigravity": "format-validated"
       }
+    },
+    {
+      "name": "fastapi-templates",
+      "description": "Create production-ready FastAPI projects with async patterns, dependency injection, and comprehensive error handling. Use when building new FastAPI applications or setting up backend API projects.",
+      "category": "Database / backend",
+      "compatibility": "yellow",
+      "source_repo": "wshobson/agents",
+      "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/api-scaffolding/skills/fastapi-templates",
+      "license": "MIT",
+      "download": "downloads/fastapi-templates.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "source_path": "plugins/api-scaffolding/skills/fastapi-templates",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "1.5.0"
     },
     {
       "name": "frontend-design",
@@ -216,6 +292,82 @@
       "added_in": "1.4.0"
     },
     {
+      "name": "gemini-live-api-dev",
+      "description": "Use this skill when building real-time, bidirectional audio/video streaming applications with Gemini Live 1 (gemini-live-1), Gemini Live Duplex 1 (gemini-live-duplex-1), and the Live Interactions API (WebRTC and WebSocket on v1beta), or BidiGenerateContent WebSocket apps with gemini-live-1, gemini-4-live (Free tier / history seeding), gemini-4-live-translate, and gemini-transcribe-live-1, or migrating legacy Live models (2.0/2.5/3.1/3.5/3.8). Covers interaction-scoped ephemeral auth tokens, WebRTC media tracks and DataChannel events, 2,000+ preset voices (default Fola), Tier 3 voice replication, thinking_level casing, VAD, async tools, reconnection, Duplex behavior tuning, pricing, rate limits, live translation, and live transcription. SDKs covered - google-genai (Python >= 3.7.0), @google/genai (TypeScript/JavaScript >= 3.7.0).",
+      "category": "AI/ML",
+      "compatibility": "yellow",
+      "source_repo": "google-gemini/gemini-skills",
+      "source_url": "https://github.com/google-gemini/gemini-skills/tree/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/skills/gemini-live-api-dev",
+      "license": "Apache-2.0",
+      "download": "downloads/gemini-live-api-dev.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "f4f25e3c8b55af599231b0a00f97dfd56d031cb2",
+      "source_path": "skills/gemini-live-api-dev",
+      "review_note": "Live API calls may require credentials, microphone/camera permissions and paid usage.",
+      "added_in": "1.5.0"
+    },
+    {
+      "name": "gh-address-comments",
+      "description": "Help address review/issue comments on the open GitHub PR for the current branch using gh CLI; verify gh auth first and prompt the user to authenticate if not logged in.",
+      "category": "Engineering discipline",
+      "compatibility": "blue",
+      "source_repo": "openai/skills",
+      "source_url": "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/gh-address-comments",
+      "license": "Apache-2.0",
+      "download": "downloads/gh-address-comments.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_path": "skills/.curated/gh-address-comments",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "1.5.0"
+    },
+    {
+      "name": "gh-fix-ci",
+      "description": "Use when a user asks to debug or fix failing GitHub PR checks that run in GitHub Actions; use `gh` to inspect checks and logs, summarize failure context, draft a fix plan, and implement only after explicit approval. Treat external providers (for example Buildkite) as out of scope and report only the details URL.",
+      "category": "DevOps / deployment",
+      "compatibility": "blue",
+      "source_repo": "openai/skills",
+      "source_url": "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/gh-fix-ci",
+      "license": "Apache-2.0",
+      "download": "downloads/gh-fix-ci.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_path": "skills/.curated/gh-fix-ci",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "1.5.0"
+    },
+    {
+      "name": "hf-cli",
+      "description": "Requires a terminal. Hugging Face Hub CLI (`hf`): download, upload and manage models, datasets, Spaces, buckets, repos, Jobs, papers, collections, discussions, webhooks and Inference Endpoints. Use whenever the user mentions hf, Hugging Face or huggingface-cli, or needs Hub storage or compute for checkpoints, data, agent traces, training or inference. Do not use without a terminal, or for Python code that only uses Hugging Face libraries without a Hub action.",
+      "category": "AI/ML",
+      "compatibility": "blue",
+      "source_repo": "huggingface/skills",
+      "source_url": "https://github.com/huggingface/skills/tree/a59341a672191f53d63157755606af3c3c3b2194/skills/hf-cli",
+      "license": "Apache-2.0",
+      "download": "downloads/hf-cli.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "a59341a672191f53d63157755606af3c3c3b2194",
+      "source_path": "skills/hf-cli",
+      "review_note": "Upstream contains shell installer pipelines and commands that can modify remote resources. Inspect installers separately and require approval for writes.",
+      "added_in": "1.5.0"
+    },
+    {
       "name": "hf-mem",
       "description": "Estimate the GPU memory needed to run a Hugging Face model (weights, KV cache and inference overhead) and whether it fits on given GPUs, without downloading it. Use when asked how much VRAM a model needs, whether it fits on a GPU, the longest context that fits, or which GGUF quantization to pick.",
       "category": "AI/ML",
@@ -254,6 +406,25 @@
       "added_in": "1.4.0"
     },
     {
+      "name": "huggingface-gradio",
+      "description": "Build Gradio web UIs and demos in Python. Use when creating, modifying, debugging, or answering questions about Gradio and its capabilities, components, event listeners, or layouts.",
+      "category": "AI/ML",
+      "compatibility": "yellow",
+      "source_repo": "huggingface/skills",
+      "source_url": "https://github.com/huggingface/skills/tree/a59341a672191f53d63157755606af3c3c3b2194/skills/huggingface-gradio",
+      "license": "Apache-2.0",
+      "download": "downloads/huggingface-gradio.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "a59341a672191f53d63157755606af3c3c3b2194",
+      "source_path": "skills/huggingface-gradio",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "1.5.0"
+    },
+    {
       "name": "huggingface-papers",
       "description": "Look up and read Hugging Face paper pages in markdown, and use the papers API for structured metadata such as authors, linked models/datasets/spaces, Github repo and project page. Use when the user shares a Hugging Face paper page URL, an arXiv URL or ID, or asks to summarize, explain, or analyze an AI research paper.",
       "category": "AI/ML",
@@ -271,6 +442,25 @@
       "source_path": "skills/huggingface-papers",
       "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
       "added_in": "1.4.0"
+    },
+    {
+      "name": "huggingface-spaces",
+      "description": "Build, deploy, and maintain applications on Hugging Face Spaces — Gradio / Docker / Static SDKs, ZeroGPU and dedicated hardware, model loading, debugging, buckets, inference providers, community grants. Use whenever the user asks to create or host an app on Hugging Face, port code onto ZeroGPU, fix a Space that won't build or run, or otherwise work with `hf spaces …`, `@spaces.GPU`, Space README frontmatter, or the `spaces` Python package.",
+      "category": "AI/ML",
+      "compatibility": "blue",
+      "source_repo": "huggingface/skills",
+      "source_url": "https://github.com/huggingface/skills/tree/a59341a672191f53d63157755606af3c3c3b2194/skills/huggingface-spaces",
+      "license": "Apache-2.0",
+      "download": "downloads/huggingface-spaces.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "a59341a672191f53d63157755606af3c3c3b2194",
+      "source_path": "skills/huggingface-spaces",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "1.5.0"
     },
     {
       "name": "huggingface-trackio",
@@ -318,6 +508,25 @@
         "codex": "format-validated",
         "antigravity": "format-validated"
       }
+    },
+    {
+      "name": "jupyter-notebook",
+      "description": "Use when the user asks to create, scaffold, or edit Jupyter notebooks (`.ipynb`) for experiments, explorations, or tutorials; prefer the bundled templates and run the helper script `new_notebook.py` to generate a clean starting notebook.",
+      "category": "Engineering discipline",
+      "compatibility": "blue",
+      "source_repo": "openai/skills",
+      "source_url": "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/jupyter-notebook",
+      "license": "Apache-2.0",
+      "download": "downloads/jupyter-notebook.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_path": "skills/.curated/jupyter-notebook",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "1.5.0"
     },
     {
       "name": "langchain-agents",
@@ -409,6 +618,25 @@
       }
     },
     {
+      "name": "netlify-deploy",
+      "description": "Deploy web projects to Netlify using the Netlify CLI (`npx netlify`). Use when the user asks to deploy, host, publish, or link a site/repo on Netlify, including preview and production deploys.",
+      "category": "DevOps / deployment",
+      "compatibility": "blue",
+      "source_repo": "openai/skills",
+      "source_url": "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/netlify-deploy",
+      "license": "Apache-2.0",
+      "download": "downloads/netlify-deploy.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_path": "skills/.curated/netlify-deploy",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "1.5.0"
+    },
+    {
       "name": "pinecone-rag",
       "description": "Managed vector database for production AI applications. Fully managed, auto-scaling, with hybrid search (dense + sparse), metadata filtering, and namespaces. Low latency (<100ms p95). Use for production RAG, recommendation systems, or semantic search at scale. Best for serverless, managed infrastruc",
       "category": "AI/ML",
@@ -435,6 +663,25 @@
         "codex": "format-validated",
         "antigravity": "format-validated"
       }
+    },
+    {
+      "name": "postgresql-table-design",
+      "description": "Use this skill when designing or reviewing a PostgreSQL-specific schema. Covers best-practices, data types, indexing, constraints, performance patterns, and advanced features",
+      "category": "Database / backend",
+      "compatibility": "yellow",
+      "source_repo": "wshobson/agents",
+      "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/database-design/skills/postgresql-table-design",
+      "license": "MIT",
+      "download": "downloads/postgresql-table-design.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "source_path": "plugins/database-design/skills/postgresql-table-design",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "1.5.0"
     },
     {
       "name": "prisma-client-api",
@@ -491,6 +738,25 @@
         "codex": "format-validated",
         "antigravity": "format-validated"
       }
+    },
+    {
+      "name": "render-deploy",
+      "description": "Deploy applications to Render by analyzing codebases, generating render.yaml Blueprints, and providing Dashboard deeplinks. Use when the user wants to deploy, host, publish, or set up their application on Render's cloud platform.",
+      "category": "DevOps / deployment",
+      "compatibility": "blue",
+      "source_repo": "openai/skills",
+      "source_url": "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/render-deploy",
+      "license": "Apache-2.0",
+      "download": "downloads/render-deploy.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_path": "skills/.curated/render-deploy",
+      "review_note": "Upstream contains a remote shell installer and deployment commands. Do not execute them automatically.",
+      "added_in": "1.5.0"
     },
     {
       "name": "requesting-code-review",
@@ -629,6 +895,25 @@
       "added_in": "1.4.0"
     },
     {
+      "name": "security-threat-model",
+      "description": "Repository-grounded threat modeling that enumerates trust boundaries, assets, attacker capabilities, abuse paths, and mitigations, and writes a concise Markdown threat model. Trigger only when the user explicitly asks to threat model a codebase or path, enumerate threats/abuse paths, or perform AppSec threat modeling. Do not trigger for general architecture summaries, code review, or non-security design work.",
+      "category": "Security",
+      "compatibility": "blue",
+      "source_repo": "openai/skills",
+      "source_url": "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/security-threat-model",
+      "license": "Apache-2.0",
+      "download": "downloads/security-threat-model.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_path": "skills/.curated/security-threat-model",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "1.5.0"
+    },
+    {
       "name": "skill-creator",
       "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.",
       "category": "Planning & workflow",
@@ -646,6 +931,25 @@
       "source_path": "skills/skill-creator",
       "review_note": "Includes CLI-driven eval scripts, a local HTML viewer and subprocess use. Inspect before executing; do not stop other processes automatically.",
       "added_in": "1.4.0"
+    },
+    {
+      "name": "sql-optimization-patterns",
+      "description": "Master SQL query optimization, indexing strategies, and EXPLAIN analysis to dramatically improve database performance and eliminate slow queries. Use when debugging slow queries, designing database schemas, or optimizing application performance.",
+      "category": "Database / backend",
+      "compatibility": "yellow",
+      "source_repo": "wshobson/agents",
+      "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/developer-essentials/skills/sql-optimization-patterns",
+      "license": "MIT",
+      "download": "downloads/sql-optimization-patterns.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "source_path": "plugins/developer-essentials/skills/sql-optimization-patterns",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "1.5.0"
     },
     {
       "name": "supabase-development",
@@ -888,6 +1192,25 @@
       }
     },
     {
+      "name": "web-perf",
+      "description": "Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance scores.",
+      "category": "DevOps / deployment",
+      "compatibility": "blue",
+      "source_repo": "cloudflare/skills",
+      "source_url": "https://github.com/cloudflare/skills/tree/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/web-perf",
+      "license": "Apache-2.0",
+      "download": "downloads/web-perf.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+      "source_path": "skills/web-perf",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "1.5.0"
+    },
+    {
       "name": "whisper",
       "description": "OpenAI's general-purpose speech recognition model. Supports 99 languages, transcription, translation to English, and language identification. Six model sizes from tiny (39M params) to large (1550M params). Use for speech-to-text, podcast transcription, or multilingual audio processing. Best for robu",
       "category": "AI/ML agent frameworks",
@@ -900,6 +1223,63 @@
         "codex": "format-validated",
         "antigravity": "format-validated"
       }
+    },
+    {
+      "name": "workers-best-practices",
+      "description": "Cloudflare Workers best practices for production applications. Use when writing, reviewing, or configuring Workers.",
+      "category": "DevOps / deployment",
+      "compatibility": "yellow",
+      "source_repo": "cloudflare/skills",
+      "source_url": "https://github.com/cloudflare/skills/tree/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/workers-best-practices",
+      "license": "Apache-2.0",
+      "download": "downloads/workers-best-practices.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+      "source_path": "skills/workers-best-practices",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "1.5.0"
+    },
+    {
+      "name": "workers-profiling",
+      "description": "Profile or debug CPU usage and memory allocation in deployed Cloudflare Workers and Durable Objects. Then use this information to optimize your code.",
+      "category": "DevOps / deployment",
+      "compatibility": "blue",
+      "source_repo": "cloudflare/skills",
+      "source_url": "https://github.com/cloudflare/skills/tree/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/workers-profiling",
+      "license": "Apache-2.0",
+      "download": "downloads/workers-profiling.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+      "source_path": "skills/workers-profiling",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "1.5.0"
+    },
+    {
+      "name": "wrangler",
+      "description": "Run or troubleshoot Wrangler CLI commands in existing projects that still have a wrangler.jsonc, wrangler.json, or wrangler.toml file, including local development, Previews, deployment, and resource management. Cloudflare CLI (cf) 1.0 is the recommended default for all new applications, and existing Wrangler projects are advised to attempt migrating to cf with cf migrate.",
+      "category": "DevOps / deployment",
+      "compatibility": "blue",
+      "source_repo": "cloudflare/skills",
+      "source_url": "https://github.com/cloudflare/skills/tree/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/wrangler",
+      "license": "Apache-2.0",
+      "download": "downloads/wrangler.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+      "source_path": "skills/wrangler",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "1.5.0"
     },
     {
       "name": "writing-plans",

@@ -2,6 +2,13 @@
 
 All notable changes to this repo are tracked here. Format loosely follows [Keep a Changelog](https://keepachangelog.com/).
 
+## [1.5.0] — 2027-01-02
+
+### Added
+- 20 source-screened preview packages; collection total 80.
+- Pinned upstream source and license, package checks, explicit preview status and per-skill provenance. Runtime and full manual vetting pending.
+- Skills: `web-perf`, `workers-best-practices`, `wrangler`, `durable-objects`, `workers-profiling`, `gh-fix-ci`, `render-deploy`, `netlify-deploy`, `gh-address-comments`, `jupyter-notebook`, `cli-creator`, `security-threat-model`, `hf-cli`, `huggingface-gradio`, `huggingface-spaces`, `gemini-live-api-dev`, `fastapi-templates`, `api-design-principles`, `postgresql-table-design`, `sql-optimization-patterns`.
+
 ## [1.4.0] — 2027-01-02
 
 ### Added
