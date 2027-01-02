@@ -29,3 +29,7 @@ This repo's own original work (README, categorization, trimming decisions) is MI
 
 **A skill stopped working / seems outdated. What do I do?**
 Open an issue using the "Report a problem with an existing skill" template. If it's a security concern, say so explicitly — see `SECURITY.md`.
+
+## Can I use these skills with Codex or Google Antigravity?
+
+See [PLATFORMS.md](PLATFORMS.md). The manifest and ZIP structure are validated; platform-specific runtime behavior is not guaranteed.

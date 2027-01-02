@@ -39,3 +39,7 @@ If you find something *already in this repo* that looks unsafe on closer inspect
 - Anything requiring a paid API key or service with no free tier, unless clearly labeled
 
 Small, well-documented PRs get merged fast. Large PRs bundling 10 unrelated skills take longer to review.
+
+## Cross-platform verification
+
+Run `python scripts/validate_skills.py` and `python -m unittest discover -s tests`. Catalog platform status must distinguish format validation from actual runtime evidence. Never mark a platform runtime-verified without a reproducible test record. Do not run contributor-supplied scripts until reviewed.
