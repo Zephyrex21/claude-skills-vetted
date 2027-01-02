@@ -15,6 +15,10 @@ This is the actual process used to build every skill currently in this repo. Don
 - [ ] **Check the actual LICENSE file**, not just what the README claims. Open the file. Confirm the SPDX identifier. If there's no LICENSE file at all, say so explicitly rather than guessing "MIT" because that's the default assumption.
 - [ ] **Test it once, for real.** Load the skill and give it a task that should trigger it. Confirm it actually changes behavior, not just that the file parses.
 
+## Preview intake
+
+A source-screened preview may be published with explicit incomplete-review status, a pinned upstream revision, original license, SOURCE.md and passing package checks. It is not fully vetted or runtime-verified. Follow [VETTING.md](VETTING.md) and complete the full checklist before promotion.
+
 ## Security
 
 This repo exists partly *because* a large fraction of publicly listed Claude Skills have documented security issues (see README for the audit citation). Do not submit:

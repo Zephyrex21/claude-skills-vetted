@@ -2,12 +2,15 @@
 
 All notable changes to this repo are tracked here. Format loosely follows [Keep a Changelog](https://keepachangelog.com/).
 
-## [Unreleased]
+## [1.4.0] — 2027-01-02
 
 ### Added
-- Responsive catalog redesign with persistent dual themes, animated hero, lightweight native WebGL graph with static fallback, skill detail dialogs, sorting and keyboard search.
+- 17 source-screened preview packages; collection total 60.
+- Pinned upstream source and license, package checks, explicit preview status and per-skill provenance. Runtime and full manual vetting pending.
+- Skills: `frontend-design`, `skill-creator`, `mcp-builder`, `uv`, `ruff`, `ty`, `hf-mem`, `huggingface-datasets`, `huggingface-papers`, `huggingface-trackio`, `trl-training`, `train-sentence-transformers`, `transformers-js`, `gemini-api-dev`, `gemini-embeddings-rag`, `supabase-postgres-best-practices`, `security-best-practices`.
 
-### Fixed
+### Site improvements
+- Purple–orange theme, GPU-free isometric SVG hero, stable two-line headline, responsive navigation, review-status filters and provenance in skill details.
 - Windows-incompatible ZIP path checks contributed by [@codeser](https://github.com/codeser) in [PR #3](https://github.com/Zephyrex21/claude-skills-vetted/pull/3).
 
 ## [1.3.0] — 2027-01-02

@@ -1,8 +1,8 @@
 {
   "repo": "claude-skills-vetted",
-  "version": "1.3.0",
-  "skill_count": 43,
-  "generated_note": "Structured index of all skills in this repo. compatibility: green = works fully in claude.ai chat, yellow = core guidance works but some sections need Claude Code, blue = Claude Code only.",
+  "version": "1.4.0",
+  "skill_count": 60,
+  "generated_note": "Claude labels are guidance-based classifications; new source-screened previews have not completed runtime or full manual reviews. Codex and Antigravity are format-validated only.",
   "skills": [
     {
       "name": "auth-implementation-patterns",
@@ -159,6 +159,139 @@
       }
     },
     {
+      "name": "frontend-design",
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+      "category": "Design / frontend",
+      "compatibility": "yellow",
+      "source_repo": "anthropics/skills",
+      "source_url": "https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design",
+      "license": "Apache-2.0",
+      "download": "downloads/frontend-design.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "source_path": "skills/frontend-design",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "1.4.0"
+    },
+    {
+      "name": "gemini-api-dev",
+      "description": "Use this skill when writing code that calls the Gemini API for text generation, multi-turn chat, multimodal understanding, image generation, video generation, music generation and editing, audio transcription (speech-to-text), speech generation (TTS), voice design, voice replication, streaming responses, background research tasks, function calling, structured output, calibrated decisions (yes/no, choice, rubric scoring), or migrating from the old generateContent API. Covers SDK usage and best practices for Gemini models and agents in Python and TypeScript.",
+      "category": "AI/ML",
+      "compatibility": "yellow",
+      "source_repo": "google-gemini/gemini-skills",
+      "source_url": "https://github.com/google-gemini/gemini-skills/tree/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/skills/gemini-api-dev",
+      "license": "Apache-2.0",
+      "download": "downloads/gemini-api-dev.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "f4f25e3c8b55af599231b0a00f97dfd56d031cb2",
+      "source_path": "skills/gemini-api-dev",
+      "review_note": "API examples include media decoding; use mock credentials and verify costs before actual calls.",
+      "added_in": "1.4.0"
+    },
+    {
+      "name": "gemini-embeddings-rag",
+      "description": "Use this skill when building retrieval-augmented generation (RAG) with the Gemini API: generating and searching embeddings, choosing a vector database, or using the managed File Search tool. Covers gemini-embedding-2, gemini-embedding-001, chunking, similarity search, File Search stores, metadata filters, and citations in Python and TypeScript.",
+      "category": "AI/ML",
+      "compatibility": "yellow",
+      "source_repo": "google-gemini/gemini-skills",
+      "source_url": "https://github.com/google-gemini/gemini-skills/tree/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/skills/gemini-embeddings-rag",
+      "license": "Apache-2.0",
+      "download": "downloads/gemini-embeddings-rag.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "f4f25e3c8b55af599231b0a00f97dfd56d031cb2",
+      "source_path": "skills/gemini-embeddings-rag",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "1.4.0"
+    },
+    {
+      "name": "hf-mem",
+      "description": "Estimate the GPU memory needed to run a Hugging Face model (weights, KV cache and inference overhead) and whether it fits on given GPUs, without downloading it. Use when asked how much VRAM a model needs, whether it fits on a GPU, the longest context that fits, or which GGUF quantization to pick.",
+      "category": "AI/ML",
+      "compatibility": "yellow",
+      "source_repo": "huggingface/skills",
+      "source_url": "https://github.com/huggingface/skills/tree/a59341a672191f53d63157755606af3c3c3b2194/skills/hf-mem",
+      "license": "Apache-2.0",
+      "download": "downloads/hf-mem.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "a59341a672191f53d63157755606af3c3c3b2194",
+      "source_path": "skills/hf-mem",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "1.4.0"
+    },
+    {
+      "name": "huggingface-datasets",
+      "description": "Use this skill for Hugging Face Dataset Viewer API workflows that fetch subset/split metadata, paginate rows, search text, apply filters, download parquet URLs, and read size or statistics.",
+      "category": "AI/ML",
+      "compatibility": "yellow",
+      "source_repo": "huggingface/skills",
+      "source_url": "https://github.com/huggingface/skills/tree/a59341a672191f53d63157755606af3c3c3b2194/skills/huggingface-datasets",
+      "license": "Apache-2.0",
+      "download": "downloads/huggingface-datasets.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "a59341a672191f53d63157755606af3c3c3b2194",
+      "source_path": "skills/huggingface-datasets",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "1.4.0"
+    },
+    {
+      "name": "huggingface-papers",
+      "description": "Look up and read Hugging Face paper pages in markdown, and use the papers API for structured metadata such as authors, linked models/datasets/spaces, Github repo and project page. Use when the user shares a Hugging Face paper page URL, an arXiv URL or ID, or asks to summarize, explain, or analyze an AI research paper.",
+      "category": "AI/ML",
+      "compatibility": "yellow",
+      "source_repo": "huggingface/skills",
+      "source_url": "https://github.com/huggingface/skills/tree/a59341a672191f53d63157755606af3c3c3b2194/skills/huggingface-papers",
+      "license": "Apache-2.0",
+      "download": "downloads/huggingface-papers.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "a59341a672191f53d63157755606af3c3c3b2194",
+      "source_path": "skills/huggingface-papers",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "1.4.0"
+    },
+    {
+      "name": "huggingface-trackio",
+      "description": "Track and visualize ML training experiments with Trackio. Use when logging metrics during training (Python API), firing alerts for training diagnostics, or retrieving/analyzing logged metrics (CLI). Supports real-time dashboard visualization, alerts with webhooks, HF Space syncing, and JSON output for automation.",
+      "category": "AI/ML",
+      "compatibility": "yellow",
+      "source_repo": "huggingface/skills",
+      "source_url": "https://github.com/huggingface/skills/tree/a59341a672191f53d63157755606af3c3c3b2194/skills/huggingface-trackio",
+      "license": "Apache-2.0",
+      "download": "downloads/huggingface-trackio.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "a59341a672191f53d63157755606af3c3c3b2194",
+      "source_path": "skills/huggingface-trackio",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "1.4.0"
+    },
+    {
       "name": "instructor",
       "description": "Extract structured data from LLM responses with Pydantic validation, retry failed extractions automatically, parse complex JSON with type safety, and stream partial results with Instructor - battle-tested structured output library",
       "category": "AI/ML agent frameworks",
@@ -241,6 +374,25 @@
         "codex": "format-validated",
         "antigravity": "format-validated"
       }
+    },
+    {
+      "name": "mcp-builder",
+      "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
+      "category": "AI/ML agent frameworks",
+      "compatibility": "yellow",
+      "source_repo": "anthropics/skills",
+      "source_url": "https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/mcp-builder",
+      "license": "Apache-2.0",
+      "download": "downloads/mcp-builder.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "source_path": "skills/mcp-builder",
+      "review_note": "Includes network-connected evaluation helpers. Use mock/local endpoints first; inspect scripts and do not transmit credentials.",
+      "added_in": "1.4.0"
     },
     {
       "name": "mongodb-development",
@@ -411,6 +563,25 @@
       }
     },
     {
+      "name": "ruff",
+      "description": "Guide for using ruff, the extremely fast Python linter and formatter. Use this when linting, formatting, or fixing Python code.",
+      "category": "Engineering discipline",
+      "compatibility": "yellow",
+      "source_repo": "astral-sh/agent-plugins",
+      "source_url": "https://github.com/astral-sh/agent-plugins/tree/5909ea5a409ca1c5cd089c5129fcd0c3467cf67f/plugins/astral/skills/ruff",
+      "license": "MIT",
+      "download": "downloads/ruff.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "5909ea5a409ca1c5cd089c5129fcd0c3467cf67f",
+      "source_path": "plugins/astral/skills/ruff",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "1.4.0"
+    },
+    {
       "name": "salary-research",
       "description": "Compare advertised pay ranges from supplied job postings by country, currency and pay period.",
       "category": "Career / job search",
@@ -439,6 +610,44 @@
       }
     },
     {
+      "name": "security-best-practices",
+      "description": "Perform language and framework specific security best-practice reviews and suggest improvements. Trigger only when the user explicitly requests security best practices guidance, a security review/report, or secure-by-default coding help. Trigger only for supported languages (python, javascript/typescript, go). Do not trigger for general code review, debugging, or non-security tasks.",
+      "category": "Security",
+      "compatibility": "yellow",
+      "source_repo": "openai/skills",
+      "source_url": "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/security-best-practices",
+      "license": "Apache-2.0",
+      "download": "downloads/security-best-practices.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_path": "skills/.curated/security-best-practices",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "1.4.0"
+    },
+    {
+      "name": "skill-creator",
+      "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.",
+      "category": "Planning & workflow",
+      "compatibility": "blue",
+      "source_repo": "anthropics/skills",
+      "source_url": "https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/skill-creator",
+      "license": "Apache-2.0",
+      "download": "downloads/skill-creator.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "source_path": "skills/skill-creator",
+      "review_note": "Includes CLI-driven eval scripts, a local HTML viewer and subprocess use. Inspect before executing; do not stop other processes automatically.",
+      "added_in": "1.4.0"
+    },
+    {
       "name": "supabase-development",
       "description": "Supabase development guidelines for database, authentication, real-time subscriptions, and Edge Functions.",
       "category": "Database / backend",
@@ -451,6 +660,25 @@
         "codex": "format-validated",
         "antigravity": "format-validated"
       }
+    },
+    {
+      "name": "supabase-postgres-best-practices",
+      "description": "Postgres best practices maintained by Supabase, for Postgres running anywhere. Load this skill BEFORE writing or changing anything that lives in a Postgres database: creating or altering tables and columns (including choosing column types), schema design, migrations and declarative schema files, RLS policies and the tests that verify them, indexes, triggers, database functions, queues and scheduled jobs (pg_cron, pgmq), vector/semantic search (pgvector), and restoring dumps (pg_restore) or importing data. Also load it when diagnosing slow queries, high CPU, timeouts, EXPLAIN plans, connection exhaustion, locking, bloat, or rows visible to the wrong user or tenant. This is not just a performance guide — schema, migration, security, and SQL authoring tasks need these rules too, even for a one-column change or a single query.",
+      "category": "Database / backend",
+      "compatibility": "yellow",
+      "source_repo": "supabase/agent-skills",
+      "source_url": "https://github.com/supabase/agent-skills/tree/c9be0e931b7930f7d02126d04774d904c381e7d7/skills/supabase-postgres-best-practices",
+      "license": "MIT",
+      "download": "downloads/supabase-postgres-best-practices.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+      "source_path": "skills/supabase-postgres-best-practices",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "1.4.0"
     },
     {
       "name": "system-design",
@@ -507,6 +735,101 @@
         "codex": "format-validated",
         "antigravity": "format-validated"
       }
+    },
+    {
+      "name": "train-sentence-transformers",
+      "description": "Train or fine-tune sentence-transformers models across `SentenceTransformer` (bi-encoder, dense or static embedding model for retrieval, similarity, clustering, classification, paraphrase mining, dedup, multimodal), `CrossEncoder` (reranker, pair scoring for two-stage retrieval / pair classification), `SparseEncoder` (SPLADE, sparse embedding model for learned-sparse retrieval), and `MultiVectorEncoder` (ColBERT / late-interaction, per-token embeddings scored with MaxSim). Covers loss selection, hard-negative mining, evaluators, distillation, LoRA, Matryoshka, and Hugging Face Hub publishing. Use for any sentence-transformers training task.",
+      "category": "AI/ML",
+      "compatibility": "yellow",
+      "source_repo": "huggingface/skills",
+      "source_url": "https://github.com/huggingface/skills/tree/a59341a672191f53d63157755606af3c3c3b2194/skills/train-sentence-transformers",
+      "license": "Apache-2.0",
+      "download": "downloads/train-sentence-transformers.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "a59341a672191f53d63157755606af3c3c3b2194",
+      "source_path": "skills/train-sentence-transformers",
+      "review_note": "Includes Python training scripts and remote-job commands; possible GPU/API costs. Inspect scripts and require approval before jobs.",
+      "added_in": "1.4.0"
+    },
+    {
+      "name": "transformers-js",
+      "description": "Use Transformers.js to run state-of-the-art machine learning models directly in JavaScript/TypeScript. Supports NLP (text classification, translation, summarization), computer vision (image classification, object detection), audio (speech recognition, audio classification), and multimodal tasks. Works in browsers and server-side runtimes (Node.js, Bun, Deno) with WebGPU/WASM using pre-trained models from Hugging Face Hub.",
+      "category": "AI/ML",
+      "compatibility": "yellow",
+      "source_repo": "huggingface/skills",
+      "source_url": "https://github.com/huggingface/skills/tree/a59341a672191f53d63157755606af3c3c3b2194/skills/transformers-js",
+      "license": "Apache-2.0",
+      "download": "downloads/transformers-js.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "a59341a672191f53d63157755606af3c3c3b2194",
+      "source_path": "skills/transformers-js",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "1.4.0"
+    },
+    {
+      "name": "trl-training",
+      "description": "Post-train LLMs with TRL (Transformers Reinforcement Learning) — SFT, DPO, GRPO, KTO, and reward-model training. Use when writing or debugging training code with the TRL Python API or the trl CLI.",
+      "category": "AI/ML",
+      "compatibility": "yellow",
+      "source_repo": "huggingface/skills",
+      "source_url": "https://github.com/huggingface/skills/tree/a59341a672191f53d63157755606af3c3c3b2194/skills/trl-training",
+      "license": "Apache-2.0",
+      "download": "downloads/trl-training.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "a59341a672191f53d63157755606af3c3c3b2194",
+      "source_path": "skills/trl-training",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "1.4.0"
+    },
+    {
+      "name": "ty",
+      "description": "Guide for using ty, the extremely fast Python type checker and language server. Use this when type checking Python code or setting up type checking in Python projects.",
+      "category": "Engineering discipline",
+      "compatibility": "yellow",
+      "source_repo": "astral-sh/agent-plugins",
+      "source_url": "https://github.com/astral-sh/agent-plugins/tree/5909ea5a409ca1c5cd089c5129fcd0c3467cf67f/plugins/astral/skills/ty",
+      "license": "MIT",
+      "download": "downloads/ty.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "5909ea5a409ca1c5cd089c5129fcd0c3467cf67f",
+      "source_path": "plugins/astral/skills/ty",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "1.4.0"
+    },
+    {
+      "name": "uv",
+      "description": "Guide for using uv, the Python package and project manager. Use this when working with Python projects, scripts, packages, or tools.",
+      "category": "Engineering discipline",
+      "compatibility": "yellow",
+      "source_repo": "astral-sh/agent-plugins",
+      "source_url": "https://github.com/astral-sh/agent-plugins/tree/5909ea5a409ca1c5cd089c5129fcd0c3467cf67f/plugins/astral/skills/uv",
+      "license": "MIT",
+      "download": "downloads/uv.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "5909ea5a409ca1c5cd089c5129fcd0c3467cf67f",
+      "source_path": "plugins/astral/skills/uv",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "1.4.0"
     },
     {
       "name": "vercel-react-best-practices",

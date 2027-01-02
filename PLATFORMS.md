@@ -1,6 +1,6 @@
 # Platform compatibility
 
-SkillVault packages use the Agent Skills directory format: a named folder with a SKILL.md manifest and optional resources. The validator checks the manifest, catalog, license presence, and exact archive contents. It does not prove runtime behavior or safety.
+SkillVault packages use the Agent Skills directory format: a named folder with a SKILL.md manifest and optional resources. The validator checks the manifest, catalog, license presence, exact archive contents, and source metadata for previews. See [VETTING.md](VETTING.md) for the distinction between source-screened previews and the original collection. It does not prove runtime behavior or safety.
 
 | Platform | Status | Setup |
 | --- | --- | --- |

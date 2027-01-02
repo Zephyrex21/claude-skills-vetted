@@ -93,6 +93,27 @@ def check_archive(zip_path, folder):
         require(not expected, f'{zip_path.name}: missing files {sorted(expected)}')
 
 
+def check_preview(skill, folder):
+    if skill.get('review_status') is None:
+        return
+    require(skill['review_status'] == 'source-screened-preview',
+            f'{folder.name}: unknown review status')
+    rev = skill.get('source_revision', '')
+    require(isinstance(rev, str) and re.fullmatch(r'[a-f0-9]{40}', rev),
+            f'{folder.name}: invalid source revision')
+    path = skill.get('source_path', '')
+    source = skill.get('source_repo', '')
+    require(isinstance(path, str) and path and not path.startswith('/')
+            and all(p not in ('', '.', '..') for p in path.split('/')),
+            f'{folder.name}: invalid source path')
+    require(skill.get('source_url') == f'https://github.com/{source}/tree/{rev}/{path}',
+            f'{folder.name}: source URL must pin the revision')
+    require((folder/'SOURCE.md').is_file() and rev in (folder/'SOURCE.md').read_text(encoding='utf-8'),
+            f'{folder.name}: missing provenance')
+    require(isinstance(skill.get('review_note'), str) and bool(skill['review_note'].strip()),
+            f'{folder.name}: missing review caveat')
+
+
 def validate(root=ROOT):
     catalog = json.loads((root/'catalog.json').read_text(encoding='utf-8'))
     skills = catalog['skills']
@@ -115,6 +136,7 @@ def validate(root=ROOT):
         require(skill['source_url'].startswith('https://github.com/'), f'{name}: source URL')
         require(skill.get('platforms') == {'codex':'format-validated','antigravity':'format-validated'},
                 f'{name}: runtime status requires a separate evidence review')
+        check_preview(skill, folder)
         check_archive(root/'downloads'/f'{name}.zip', folder)
     return len(names)
 

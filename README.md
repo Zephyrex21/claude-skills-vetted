@@ -1,13 +1,13 @@
 # SkillVault
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
-![Skills](https://img.shields.io/badge/skills-43-brightgreen.svg)
+![Skills](https://img.shields.io/badge/skills-60-brightgreen.svg)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-orange.svg)
 ![Validate Skills](https://github.com/Zephyrex21/claude-skills-vetted/actions/workflows/validate-skills.yml/badge.svg)
 ![Stars](https://img.shields.io/github/stars/Zephyrex21/claude-skills-vetted?style=flat)
 ![Last Commit](https://img.shields.io/github/last-commit/Zephyrex21/claude-skills-vetted)
 
-A curated collection of 43 AI agent skills, with explicit Claude compatibility classifications and structurally validated packages for Codex and Google Antigravity. Runtime verification on each platform is tracked separately.
+A collection of 60 AI agent skill packages: 43 previously curated skills and 17 source-screened previews. All packages are structurally validated; full manual vetting and runtime testing of new previews are outstanding.
 
 Explore the [catalog](catalog.json), [platform installation guide](PLATFORMS.md), and [contributors](CONTRIBUTORS.md). Browse the [live SkillVault website](https://zephyrex21.github.io/claude-skills-vetted/) for search, filters and downloads.
 
@@ -31,8 +31,8 @@ A machine-readable index of every skill — name, description, category, compati
 Most "awesome-claude-skills" lists are raw link dumps. A [Snyk security audit of ~4,000 skills](https://github.com/obviousworks/Claude-AI-skills-collection-2026) found 36% had at least one security flaw and 76 were confirmed malicious. Separately, a lot of skills are written for **Claude Code specifically** — they lean on subagent dispatch, persistent local git state, or CLI tools like `gh` — and silently do nothing in claude.ai's web/mobile chat interface, where the sandbox resets between sessions.
 
 This repo exists to fix both problems:
-- Every skill here has been **read in full**, not just linked.
-- Every skill has been **trimmed** of Claude-Code-only dependencies and bloat (one skill went from 1.4MB → 95KB by dropping 17 irrelevant language guides).
+- Original curated entries were reviewed under the original vetting workflow. New previews are source-pinned, license-checked and statically screened, not promoted to fully vetted until the review and runtime checklist is complete.
+- New previews retain upstream resources, including optional scripts; their provenance notes describe modifications and known limitations.
 - Every skill's frontmatter has been **checked against claude.ai's upload requirements** (only `name`, `description`, `license`, `compatibility`, `metadata`, `allowed-tools` are allowed — extra fields like `version`/`author`/`tags` will reject the upload).
 - Every skill is labeled with its curated Claude compatibility classification. Codex and Antigravity labels describe package format validation, not runtime testing.
 
@@ -151,6 +151,30 @@ This repo exists to fix both problems:
 | [`secrets-management`](skills/secrets-management) | 🟢 | Secure secrets handling in CI/CD — Vault, AWS Secrets Manager, platform-native | [wshobson/agents](https://github.com/wshobson/agents) | MIT |
 
 ---
+
+## Source-screened expansion (preview)
+
+These additions are **not yet fully vetted**: package structure, source revision, source file hashes, license text, basic static risk screening and Python syntax were checked; full manual and runtime reviews remain outstanding. Inspect `SOURCE.md` before installing. Compatibility labels are conservative estimates.
+
+| Skill | Compat | Category | Upstream | License |
+|---|---|---|---|---|
+| [`frontend-design`](skills/frontend-design) | 🟡 | Design / frontend | [anthropics/skills](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design) | Apache-2.0 |
+| [`gemini-api-dev`](skills/gemini-api-dev) | 🟡 | AI/ML | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills/tree/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/skills/gemini-api-dev) | Apache-2.0 |
+| [`gemini-embeddings-rag`](skills/gemini-embeddings-rag) | 🟡 | AI/ML | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills/tree/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/skills/gemini-embeddings-rag) | Apache-2.0 |
+| [`hf-mem`](skills/hf-mem) | 🟡 | AI/ML | [huggingface/skills](https://github.com/huggingface/skills/tree/a59341a672191f53d63157755606af3c3c3b2194/skills/hf-mem) | Apache-2.0 |
+| [`huggingface-datasets`](skills/huggingface-datasets) | 🟡 | AI/ML | [huggingface/skills](https://github.com/huggingface/skills/tree/a59341a672191f53d63157755606af3c3c3b2194/skills/huggingface-datasets) | Apache-2.0 |
+| [`huggingface-papers`](skills/huggingface-papers) | 🟡 | AI/ML | [huggingface/skills](https://github.com/huggingface/skills/tree/a59341a672191f53d63157755606af3c3c3b2194/skills/huggingface-papers) | Apache-2.0 |
+| [`huggingface-trackio`](skills/huggingface-trackio) | 🟡 | AI/ML | [huggingface/skills](https://github.com/huggingface/skills/tree/a59341a672191f53d63157755606af3c3c3b2194/skills/huggingface-trackio) | Apache-2.0 |
+| [`mcp-builder`](skills/mcp-builder) | 🟡 | AI/ML agent frameworks | [anthropics/skills](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/mcp-builder) | Apache-2.0 |
+| [`ruff`](skills/ruff) | 🟡 | Engineering discipline | [astral-sh/agent-plugins](https://github.com/astral-sh/agent-plugins/tree/5909ea5a409ca1c5cd089c5129fcd0c3467cf67f/plugins/astral/skills/ruff) | MIT |
+| [`security-best-practices`](skills/security-best-practices) | 🟡 | Security | [openai/skills](https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/security-best-practices) | Apache-2.0 |
+| [`skill-creator`](skills/skill-creator) | 🔵 | Planning & workflow | [anthropics/skills](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/skill-creator) | Apache-2.0 |
+| [`supabase-postgres-best-practices`](skills/supabase-postgres-best-practices) | 🟡 | Database / backend | [supabase/agent-skills](https://github.com/supabase/agent-skills/tree/c9be0e931b7930f7d02126d04774d904c381e7d7/skills/supabase-postgres-best-practices) | MIT |
+| [`train-sentence-transformers`](skills/train-sentence-transformers) | 🟡 | AI/ML | [huggingface/skills](https://github.com/huggingface/skills/tree/a59341a672191f53d63157755606af3c3c3b2194/skills/train-sentence-transformers) | Apache-2.0 |
+| [`transformers-js`](skills/transformers-js) | 🟡 | AI/ML | [huggingface/skills](https://github.com/huggingface/skills/tree/a59341a672191f53d63157755606af3c3c3b2194/skills/transformers-js) | Apache-2.0 |
+| [`trl-training`](skills/trl-training) | 🟡 | AI/ML | [huggingface/skills](https://github.com/huggingface/skills/tree/a59341a672191f53d63157755606af3c3c3b2194/skills/trl-training) | Apache-2.0 |
+| [`ty`](skills/ty) | 🟡 | Engineering discipline | [astral-sh/agent-plugins](https://github.com/astral-sh/agent-plugins/tree/5909ea5a409ca1c5cd089c5129fcd0c3467cf67f/plugins/astral/skills/ty) | MIT |
+| [`uv`](skills/uv) | 🟡 | Engineering discipline | [astral-sh/agent-plugins](https://github.com/astral-sh/agent-plugins/tree/5909ea5a409ca1c5cd089c5129fcd0c3467cf67f/plugins/astral/skills/uv) | MIT |
 
 ## What we deliberately left out
 

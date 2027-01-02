@@ -2,8 +2,9 @@
 const byId = id => document.getElementById(id);
 const labels = {green:'Chat-ready',yellow:'Chat-partial',blue:'Claude Code'};
 const repo = 'https://github.com/Zephyrex21/claude-skills-vetted';
-const glyphs = {'AI/ML':'AI','AI/ML agent frameworks':'◇','Career / job search':'CV','Database / backend':'DB','Design / frontend':'UI','DevOps / deployment':'↑','Engineering discipline':'</>','Interview / system design':'SD','Planning & workflow':'≡','Security':'⊙','Testing':'✓'};
-let skills = [];
+const glyphs = {'AI/ML':'AI','AI/ML agent frameworks':'◇','Career / job search':'CV','Database / backend':'DB','Design / frontend':'UI','DevOps / deployment':'↑','Engineering discipline':'</>','Interview / system design':'SD','Planning & workflow':'≡','Security':'⊙','Testing':'✓','Data engineering':'DE'};
+let skills = [], limit=24;
+const isPreview = s => s.review_status === 'source-screened-preview';
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 function el(tag, text, className) {
   const node = document.createElement(tag);
@@ -21,7 +22,7 @@ function options(id, values) {
 }
 function appendTags(tags,s) {
   tags.replaceChildren(el('span',labels[s.compatibility] || 'Unclassified','tag '+s.compatibility),
-    el('span',s.license,'tag'),el('span','Format checked','tag'));
+    el('span',s.license,'tag'),el('span',isPreview(s)?'Preview':'Format checked',isPreview(s)?'tag preview':'tag'));
 }
 function sourceUrl(s) { return repo+'/tree/main/skills/'+encodeURIComponent(s.name); }
 function downloadUrl(s) { return repo+'/raw/main/downloads/'+encodeURIComponent(s.name)+'.zip'; }
@@ -31,19 +32,25 @@ function openDetails(s) {
   byId('dialog-category').textContent=s.category;
   byId('dialog-description').textContent=s.description;
   appendTags(byId('dialog-tags'),s);
+  byId('dialog-note').textContent=isPreview(s)?'Source-screened preview: full manual review and runtime verification pending. '+s.review_note:'Codex and Antigravity packages are format-checked; runtime compatibility is not yet verified.';
+  const provenance=byId('dialog-provenance');
+  provenance.replaceChildren(el('span','Upstream: '+s.source_repo,'provenance-label'));
+  if(s.source_revision)provenance.append(el('code',s.source_revision.slice(0,12)));
+  if(s.source_url && /^https:\/\/github\.com\//.test(s.source_url))provenance.append(urlLink('Upstream ↗',s.source_url,'text-link'));
   byId('dialog-links').replaceChildren(urlLink('View source ↗',sourceUrl(s),'secondary'),urlLink('Download ZIP ↓',downloadUrl(s),'primary'));
   dialog.showModal();
 }
 function render() {
   const query = byId('query').value.toLowerCase().trim();
-  const category = byId('category').value, compat = byId('compat').value, license = byId('license').value;
-  const filtered = skills.filter(s => (!category || s.category === category) && (!compat || s.compatibility === compat) && (!license || s.license === license) && query.split(/\s+/).every(word => [s.name,s.description,s.category,s.source_repo].join(' ').toLowerCase().includes(word)));
+  const category = byId('category').value, compat = byId('compat').value, license = byId('license').value, review=byId('review').value;
+  const filtered = skills.filter(s => (!category || s.category === category) && (!compat || s.compatibility === compat) && (!license || s.license === license) && (!review || (review==='preview')===isPreview(s)) && query.split(/\s+/).every(word => [s.name,s.description,s.category,s.source_repo].join(' ').toLowerCase().includes(word)));
   const sort = byId('sort').value;
-  filtered.sort((a,b) => sort==='reverse'?b.name.localeCompare(a.name):sort==='category'?a.category.localeCompare(b.category)||a.name.localeCompare(b.name):a.name.localeCompare(b.name));
+  filtered.sort((a,b) => sort==='newest'?((b.added_in||'').localeCompare(a.added_in||'')||a.name.localeCompare(b.name)):sort==='reverse'?b.name.localeCompare(a.name):sort==='category'?a.category.localeCompare(b.category)||a.name.localeCompare(b.name):a.name.localeCompare(b.name));
   const results = byId('results'); results.replaceChildren();
-  byId('status').textContent = filtered.length + ' of ' + skills.length + ' skills';
+  byId('status').textContent = filtered.length + ' of ' + skills.length + ' skills' + (filtered.length>limit?' · Showing '+limit:'');
+  byId('load-more').hidden=filtered.length<=limit;
   if (!filtered.length) results.append(el('p','No matching skills. Try another search or clear your filters.','empty'));
-  for (const [i,s] of filtered.entries()) {
+  for (const [i,s] of filtered.slice(0,limit).entries()) {
     const article = el('article',undefined,'skill'+(!reduced.matches && i<9?' card-in':''));
     article.style.setProperty('--delay',Math.min(i,8)*28+'ms');
     const top=el('div',undefined,'card-top'),icon=el('span',glyphs[s.category]||'◇','skill-icon');
@@ -57,6 +64,19 @@ function render() {
     links.append(info,urlLink('View skill ↗',sourceUrl(s)),urlLink('Download ↓',downloadUrl(s)));
     article.append(tags,links);results.append(article);
   }
+}
+function initNav(){
+  const menu=byId('menu-toggle'),nav=byId('main-nav'),header=document.querySelector('.top');
+  function setMenu(open){menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Close navigation':'Open navigation');nav.classList.toggle('is-open',open);}
+  menu.addEventListener('click',()=>setMenu(menu.getAttribute('aria-expanded')!=='true'));
+  nav.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false);});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.getAttribute('aria-expanded')==='true'){setMenu(false);menu.focus();}});
+  document.addEventListener('click',e=>{if(!header.contains(e.target))setMenu(false);});
+  const search=()=>{setMenu(false);byId('catalog').scrollIntoView({behavior:reduced.matches?'instant':'smooth'});byId('query').focus({preventScroll:true});};
+  byId('nav-search').addEventListener('click',search);
+  let ticking=false;
+  function update(){const y=scrollY;header.classList.toggle('scrolled',y>16);let current='home';for(const name of ['catalog','workflow'])if(byId(name).getBoundingClientRect().top<160)current=name;for(const a of nav.querySelectorAll('[data-section]')){if(a.dataset.section===current)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');}ticking=false;}
+  window.addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(update);}},{passive:true});update();
 }
 function updateTheme(theme) {
   document.documentElement.dataset.theme=theme;
@@ -84,7 +104,7 @@ async function init() {
   byId('dialog-close').addEventListener('click',()=>byId('skill-dialog').close());
   byId('skill-dialog').addEventListener('click',event=>{if(event.target===byId('skill-dialog')){const r=event.target.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)event.target.close();}});
   document.addEventListener('keydown',event=>{if(event.key==='/'&&!event.ctrlKey&&!event.metaKey&&!event.altKey&&!event.defaultPrevented&&!/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)&&!document.activeElement.isContentEditable&&!byId('skill-dialog').open){event.preventDefault();byId('query').focus();}});
-  initMotion();
+  initMotion();initNav();
   try {
     const response = await fetch('./catalog.json');
     if (!response.ok) throw new Error('Catalog request failed');
@@ -92,11 +112,12 @@ async function init() {
     skills = catalog.skills;
     byId('total').textContent = skills.length;
     byId('categories').textContent = new Set(skills.map(s => s.category)).size;
-    byId('chat-ready').textContent = skills.filter(s=>s.compatibility==='green').length;
+    byId('preview-count').textContent = skills.filter(isPreview).length;
     byId('version').textContent = 'v'+catalog.version;
     options('category',skills.map(s => s.category));options('license',skills.map(s => s.license));
-    for (const id of ['query','category','compat','license','sort']) byId(id).addEventListener(id==='query'?'input':'change',render);
-    byId('reset').addEventListener('click',() => {for(const id of ['query','category','compat','license'])byId(id).value='';byId('sort').value='name';render();byId('query').focus()});
+    for (const id of ['query','category','compat','license','review','sort']) byId(id).addEventListener(id==='query'?'input':'change',()=>{limit=24;render();});
+    byId('load-more').addEventListener('click',()=>{limit+=24;render();});
+    byId('reset').addEventListener('click',() => {for(const id of ['query','category','compat','license','review'])byId(id).value='';byId('sort').value='name';limit=24;render();byId('query').focus()});
     render();
   } catch (error) {
     byId('status').textContent='Unable to load the catalog. Try refreshing or use GitHub.';
