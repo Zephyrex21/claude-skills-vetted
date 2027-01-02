@@ -20,7 +20,7 @@ jobs:
       - run: python scripts/validate_skills.py
       - run: python -m unittest discover -s tests
       - run: python scripts/build_site.py
-      - run: node --check site/app.js
+      - run: for file in site/*.js; do node --check "$file" || exit 1; done
   release:
     needs: validate
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'

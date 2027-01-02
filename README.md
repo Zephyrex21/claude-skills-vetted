@@ -9,7 +9,7 @@
 
 A curated collection of 43 AI agent skills, with explicit Claude compatibility classifications and structurally validated packages for Codex and Google Antigravity. Runtime verification on each platform is tracked separately.
 
-Explore the [catalog](catalog.json), [platform installation guide](PLATFORMS.md), and [contributors](CONTRIBUTORS.md). The searchable website is built from this catalog.
+Explore the [catalog](catalog.json), [platform installation guide](PLATFORMS.md), and [contributors](CONTRIBUTORS.md). Browse the [live SkillVault website](https://zephyrex21.github.io/claude-skills-vetted/) for search, filters and downloads.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the vetting checklist, [SECURITY.md](SECURITY.md) for how we handle unsafe skills, [FAQ.md](FAQ.md) for common questions, and [CHANGELOG.md](CHANGELOG.md) for version history.
 
