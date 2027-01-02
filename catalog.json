@@ -1,8 +1,8 @@
 {
   "repo": "claude-skills-vetted",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "skill_count": 100,
-  "generated_note": "Claude labels are guidance-based classifications; new source-screened previews have not completed runtime or full manual reviews. Codex and Antigravity are format-validated only.",
+  "generated_note": "Codex CLI discovery verified against recorded ZIP hashes; Claude and Antigravity remain format-validated. No model activation or full manual review claimed for previews.",
   "skills": [
     {
       "name": "airflow-dag-patterns",
@@ -14,7 +14,7 @@
       "license": "MIT",
       "download": "downloads/airflow-dag-patterns.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -33,7 +33,7 @@
       "license": "MIT",
       "download": "downloads/api-design-principles.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -52,7 +52,7 @@
       "license": "MIT",
       "download": "downloads/architecture-decision-records.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -71,7 +71,7 @@
       "license": "MIT",
       "download": "downloads/auth-implementation-patterns.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -85,7 +85,7 @@
       "license": "MIT",
       "download": "downloads/brainstorming.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -99,7 +99,7 @@
       "license": "MIT",
       "download": "downloads/chroma.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -118,7 +118,7 @@
       "license": "CC-BY-NC-SA-4.0",
       "download": "downloads/ci-cd-pipelines.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -132,7 +132,7 @@
       "license": "Apache-2.0",
       "download": "downloads/cli-creator.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -151,7 +151,7 @@
       "license": "MIT",
       "download": "downloads/clip.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -165,7 +165,7 @@
       "license": "MIT",
       "download": "downloads/code-review-skill.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -179,7 +179,7 @@
       "license": "MIT",
       "download": "downloads/cover-letter-generator.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -193,7 +193,7 @@
       "license": "MIT",
       "download": "downloads/crewai.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -207,7 +207,7 @@
       "license": "MIT",
       "download": "downloads/data-quality-frameworks.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -226,7 +226,7 @@
       "license": "MIT",
       "download": "downloads/dbt-transformation-patterns.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -245,7 +245,7 @@
       "license": "MIT",
       "download": "downloads/dependency-upgrade.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -264,7 +264,7 @@
       "license": "MIT",
       "download": "downloads/design-studio.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -278,7 +278,7 @@
       "license": "Apache-2.0",
       "download": "downloads/docker.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -292,7 +292,7 @@
       "license": "MIT",
       "download": "downloads/dspy.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -306,7 +306,7 @@
       "license": "Apache-2.0",
       "download": "downloads/durable-objects.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -325,7 +325,7 @@
       "license": "MIT",
       "download": "downloads/embedding-strategies.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -344,7 +344,7 @@
       "license": "MIT",
       "download": "downloads/error-handling-patterns.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -363,7 +363,7 @@
       "license": "MIT",
       "download": "downloads/executing-plans.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -377,7 +377,7 @@
       "license": "MIT",
       "download": "downloads/faiss.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -396,7 +396,7 @@
       "license": "MIT",
       "download": "downloads/fastapi-templates.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -415,7 +415,7 @@
       "license": "Apache-2.0",
       "download": "downloads/frontend-design.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -434,7 +434,7 @@
       "license": "Apache-2.0",
       "download": "downloads/gemini-api-dev.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -453,7 +453,7 @@
       "license": "Apache-2.0",
       "download": "downloads/gemini-embeddings-rag.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -472,7 +472,7 @@
       "license": "Apache-2.0",
       "download": "downloads/gemini-live-api-dev.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -491,7 +491,7 @@
       "license": "Apache-2.0",
       "download": "downloads/gh-address-comments.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -510,7 +510,7 @@
       "license": "Apache-2.0",
       "download": "downloads/gh-fix-ci.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -529,7 +529,7 @@
       "license": "MIT",
       "download": "downloads/git-advanced-workflows.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -548,7 +548,7 @@
       "license": "Apache-2.0",
       "download": "downloads/hf-cli.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -567,7 +567,7 @@
       "license": "Apache-2.0",
       "download": "downloads/hf-mem.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -586,7 +586,7 @@
       "license": "Apache-2.0",
       "download": "downloads/huggingface-datasets.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -605,7 +605,7 @@
       "license": "Apache-2.0",
       "download": "downloads/huggingface-gradio.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -624,7 +624,7 @@
       "license": "Apache-2.0",
       "download": "downloads/huggingface-papers.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -643,7 +643,7 @@
       "license": "Apache-2.0",
       "download": "downloads/huggingface-spaces.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -662,7 +662,7 @@
       "license": "Apache-2.0",
       "download": "downloads/huggingface-trackio.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -681,7 +681,7 @@
       "license": "MIT",
       "download": "downloads/hybrid-search-implementation.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -700,7 +700,7 @@
       "license": "MIT",
       "download": "downloads/instructor.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -714,7 +714,7 @@
       "license": "MIT",
       "download": "downloads/interview-prep-generator.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -728,7 +728,7 @@
       "license": "Apache-2.0",
       "download": "downloads/jupyter-notebook.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -747,7 +747,7 @@
       "license": "MIT",
       "download": "downloads/langchain-agents.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -761,7 +761,7 @@
       "license": "MIT",
       "download": "downloads/langsmith.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -775,7 +775,7 @@
       "license": "MIT",
       "download": "downloads/linkedin-profile-optimizer.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -789,7 +789,7 @@
       "license": "MIT",
       "download": "downloads/llamaindex.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -803,7 +803,7 @@
       "license": "MIT",
       "download": "downloads/llm-evaluation.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -822,7 +822,7 @@
       "license": "Apache-2.0",
       "download": "downloads/mcp-builder.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -841,7 +841,7 @@
       "license": "Apache-2.0",
       "download": "downloads/mongodb-development.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -855,7 +855,7 @@
       "license": "Apache-2.0",
       "download": "downloads/netlify-deploy.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -874,7 +874,7 @@
       "license": "MIT",
       "download": "downloads/nextjs-app-router-patterns.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -893,7 +893,7 @@
       "license": "MIT",
       "download": "downloads/openapi-spec-generation.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -912,7 +912,7 @@
       "license": "MIT",
       "download": "downloads/pinecone-rag.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -926,7 +926,7 @@
       "license": "Apache-2.0",
       "download": "downloads/playwright.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -940,7 +940,7 @@
       "license": "MIT",
       "download": "downloads/postgresql-table-design.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -959,7 +959,7 @@
       "license": "MIT",
       "download": "downloads/prisma-client-api.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -973,7 +973,7 @@
       "license": "MIT",
       "download": "downloads/prisma-database-setup.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -987,7 +987,7 @@
       "license": "Apache-2.0",
       "download": "downloads/pytest.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -1001,7 +1001,7 @@
       "license": "MIT",
       "download": "downloads/react-state-management.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -1020,7 +1020,7 @@
       "license": "MIT",
       "download": "downloads/receiving-code-review.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -1034,7 +1034,7 @@
       "license": "Apache-2.0",
       "download": "downloads/render-deploy.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -1053,7 +1053,7 @@
       "license": "MIT",
       "download": "downloads/requesting-code-review.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -1067,7 +1067,7 @@
       "license": "MIT",
       "download": "downloads/resume-ats-optimizer.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -1081,7 +1081,7 @@
       "license": "MIT",
       "download": "downloads/resume-bullet-writer.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -1095,7 +1095,7 @@
       "license": "MIT",
       "download": "downloads/resume-formatter.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -1109,7 +1109,7 @@
       "license": "MIT",
       "download": "downloads/resume-tailor.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -1123,7 +1123,7 @@
       "license": "MIT",
       "download": "downloads/ruff.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -1142,7 +1142,7 @@
       "license": "MIT",
       "download": "downloads/salary-research.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -1156,7 +1156,7 @@
       "license": "MIT",
       "download": "downloads/secrets-management.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -1170,7 +1170,7 @@
       "license": "Apache-2.0",
       "download": "downloads/security-best-practices.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -1189,7 +1189,7 @@
       "license": "Apache-2.0",
       "download": "downloads/security-threat-model.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -1208,7 +1208,7 @@
       "license": "Apache-2.0",
       "download": "downloads/skill-creator.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -1227,7 +1227,7 @@
       "license": "MIT",
       "download": "downloads/spark-optimization.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -1246,7 +1246,7 @@
       "license": "MIT",
       "download": "downloads/sql-optimization-patterns.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -1265,7 +1265,7 @@
       "license": "Apache-2.0",
       "download": "downloads/supabase-development.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -1279,7 +1279,7 @@
       "license": "MIT",
       "download": "downloads/supabase-postgres-best-practices.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -1298,7 +1298,7 @@
       "license": "MIT",
       "download": "downloads/system-design.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -1312,7 +1312,7 @@
       "license": "MIT",
       "download": "downloads/systematic-debugging.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -1326,7 +1326,7 @@
       "license": "MIT",
       "download": "downloads/tailwind-design-system.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -1345,7 +1345,7 @@
       "license": "MIT",
       "download": "downloads/tech-resume-optimizer.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -1359,7 +1359,7 @@
       "license": "MIT",
       "download": "downloads/test-driven-development.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -1373,7 +1373,7 @@
       "license": "Apache-2.0",
       "download": "downloads/train-sentence-transformers.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -1392,7 +1392,7 @@
       "license": "Apache-2.0",
       "download": "downloads/transformers-js.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -1411,7 +1411,7 @@
       "license": "Apache-2.0",
       "download": "downloads/trl-training.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -1430,7 +1430,7 @@
       "license": "MIT",
       "download": "downloads/ty.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -1449,7 +1449,7 @@
       "license": "MIT",
       "download": "downloads/typescript-advanced-types.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -1468,7 +1468,7 @@
       "license": "MIT",
       "download": "downloads/uv.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -1487,7 +1487,7 @@
       "license": "MIT",
       "download": "downloads/vercel-react-best-practices.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -1501,7 +1501,7 @@
       "license": "MIT",
       "download": "downloads/verification-before-completion.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -1515,7 +1515,7 @@
       "license": "Apache-2.0",
       "download": "downloads/vitest.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -1529,7 +1529,7 @@
       "license": "MIT",
       "download": "downloads/vllm.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -1548,7 +1548,7 @@
       "license": "MIT",
       "download": "downloads/wcag-audit-patterns.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -1567,7 +1567,7 @@
       "license": "MIT",
       "download": "downloads/web-design-guidelines.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -1581,7 +1581,7 @@
       "license": "Apache-2.0",
       "download": "downloads/web-perf.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -1600,7 +1600,7 @@
       "license": "MIT",
       "download": "downloads/whisper.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -1614,7 +1614,7 @@
       "license": "Apache-2.0",
       "download": "downloads/workers-best-practices.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -1633,7 +1633,7 @@
       "license": "Apache-2.0",
       "download": "downloads/workers-profiling.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -1652,7 +1652,7 @@
       "license": "Apache-2.0",
       "download": "downloads/wrangler.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       },
       "review_status": "source-screened-preview",
@@ -1671,7 +1671,7 @@
       "license": "MIT",
       "download": "downloads/writing-plans.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     },
@@ -1685,7 +1685,7 @@
       "license": "MIT",
       "download": "downloads/writing-skills.zip",
       "platforms": {
-        "codex": "format-validated",
+        "codex": "discovery-verified",
         "antigravity": "format-validated"
       }
     }

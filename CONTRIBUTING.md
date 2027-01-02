@@ -4,7 +4,7 @@ Thanks for wanting to add a skill. The bar here is higher than "found it on GitH
 
 ## The vetting checklist
 
-This is the actual process used to build every skill currently in this repo. Don't skip steps.
+This is the required process for fully vetted skills; previews have an explicitly incomplete review. Don't skip steps.
 
 - [ ] **Read the entire `SKILL.md`**, not just the description. If the skill has `references/` or `scripts/` folders, skim those too.
 - [ ] **Check the frontmatter.** claude.ai's uploader only accepts these YAML fields: `name`, `description`, `license`, `compatibility`, `metadata`, `allowed-tools`. Anything else (`version`, `author`, `tags`, `dependencies`, `argument-hint`) will cause the upload to fail — strip it out.

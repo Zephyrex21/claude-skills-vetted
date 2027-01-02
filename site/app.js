@@ -3,7 +3,7 @@ const byId = id => document.getElementById(id);
 const labels = {green:'Chat-ready',yellow:'Chat-partial',blue:'Claude Code'};
 const repo = 'https://github.com/Zephyrex21/claude-skills-vetted';
 const glyphs = {'AI/ML':'AI','AI/ML agent frameworks':'◇','Career / job search':'CV','Database / backend':'DB','Design / frontend':'UI','DevOps / deployment':'↑','Engineering discipline':'</>','Interview / system design':'SD','Planning & workflow':'≡','Security':'⊙','Testing':'✓','Data engineering':'DE'};
-let skills = [], limit=24;
+let skills = [], limit=24, selectedSkill=null;
 const isPreview = s => s.review_status === 'source-screened-preview';
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 function el(tag, text, className) {
@@ -27,25 +27,46 @@ function appendTags(tags,s) {
 function sourceUrl(s) { return repo+'/tree/main/skills/'+encodeURIComponent(s.name); }
 function downloadUrl(s) { return repo+'/raw/main/downloads/'+encodeURIComponent(s.name)+'.zip'; }
 function openDetails(s) {
-  const dialog=byId('skill-dialog');
+  const dialog=byId('skill-dialog');selectedSkill=s;
   byId('dialog-title').textContent=s.name;
   byId('dialog-category').textContent=s.category;
   byId('dialog-description').textContent=s.description;
   appendTags(byId('dialog-tags'),s);
-  byId('dialog-note').textContent=isPreview(s)?'Source-screened preview: full manual review and runtime verification pending. '+s.review_note:'Codex and Antigravity packages are format-checked; runtime compatibility is not yet verified.';
+  byId('dialog-note').textContent=isPreview(s)?'Source-screened preview: full manual review and runtime verification pending. '+s.review_note:'Codex metadata discovery has been checked; Claude and Antigravity runtime tests are pending.';
   const provenance=byId('dialog-provenance');
   provenance.replaceChildren(el('span','Upstream: '+s.source_repo,'provenance-label'));
   if(s.source_revision)provenance.append(el('code',s.source_revision.slice(0,12)));
   if(s.source_url && /^https:\/\/github\.com\//.test(s.source_url))provenance.append(urlLink('Upstream ↗',s.source_url,'text-link'));
   byId('dialog-links').replaceChildren(urlLink('View source ↗',sourceUrl(s),'secondary'),urlLink('Download ZIP ↓',downloadUrl(s),'primary'));
-  dialog.showModal();
+  updateInstall();
+  const related=byId('related-skills');related.replaceChildren();
+  for(const other of skills.filter(x=>x.name!==s.name&&x.category===s.category).slice(0,3)){
+    const b=el('button',other.name,'topic');b.type='button';b.addEventListener('click',()=>{openDetails(other);dialog.scrollTop=0;byId('dialog-close').focus();});related.append(b);
+  }
+  if(!dialog.open)dialog.showModal();
+}
+function updateInstall(){
+  if(!selectedSkill)return;
+  const platform=byId('install-platform').value, s=selectedSkill;
+  byId('platform-evidence').textContent=platform==='codex'&&s.platforms.codex==='discovery-verified'?'Codex CLI discovery verified (metadata only). Agent task execution untested.':'Package layout checked; agent runtime untested.';
+  byId('install-command').textContent='python scripts/install_skill.py '+s.name+' --platform '+platform+' --scope user'+(isPreview(s)?' --allow-preview':'');
+  byId('copy-status').textContent=isPreview(s)?'Preview: only use this command after reading the source and license.':'';
+}
+const topics=[['AI & ML','AI/ML'],['Build an app','Design / frontend'],['Debug & ship','Engineering discipline'],['Deploy','DevOps / deployment'],['Data pipelines','Data engineering'],['Find a job','Career / job search'],['Secure a project','Security']];
+function initTopics(){
+  for(const [label,category] of topics){
+    const b=el('button',label,'topic');b.type='button';b.dataset.category=category;b.setAttribute('aria-pressed','false');
+    b.addEventListener('click',()=>{const active=byId('category').value===category;for(const id of ['query','compat','license','review'])byId(id).value='';byId('category').value=active?'':category;byId('sort').value='relevance';limit=24;render();});byId('quick-topics').append(b);
+  }
 }
 function render() {
   const query = byId('query').value.toLowerCase().trim();
   const category = byId('category').value, compat = byId('compat').value, license = byId('license').value, review=byId('review').value;
   const filtered = skills.filter(s => (!category || s.category === category) && (!compat || s.compatibility === compat) && (!license || s.license === license) && (!review || (review==='preview')===isPreview(s)) && query.split(/\s+/).every(word => [s.name,s.description,s.category,s.source_repo].join(' ').toLowerCase().includes(word)));
   const sort = byId('sort').value;
-  filtered.sort((a,b) => sort==='newest'?((b.added_in||'').localeCompare(a.added_in||'')||a.name.localeCompare(b.name)):sort==='reverse'?b.name.localeCompare(a.name):sort==='category'?a.category.localeCompare(b.category)||a.name.localeCompare(b.name):a.name.localeCompare(b.name));
+  for(const b of byId('quick-topics').children)b.setAttribute('aria-pressed',String(b.dataset.category===category));
+  const score=s=>query.split(/\s+/).reduce((sum,word)=>sum+(s.name.toLowerCase().includes(word)?8:0)+(s.category.toLowerCase().includes(word)?3:0)+(s.description.toLowerCase().includes(word)?1:0),0);
+  filtered.sort((a,b) => sort==='relevance'?(score(b)-score(a)||Number(isPreview(a))-Number(isPreview(b))||a.name.localeCompare(b.name)):sort==='newest'?((b.added_in||'').localeCompare(a.added_in||'')||a.name.localeCompare(b.name)):sort==='reverse'?b.name.localeCompare(a.name):sort==='category'?a.category.localeCompare(b.category)||a.name.localeCompare(b.name):a.name.localeCompare(b.name));
   const results = byId('results'); results.replaceChildren();
   byId('status').textContent = filtered.length + ' of ' + skills.length + ' skills' + (filtered.length>limit?' · Showing '+limit:'');
   byId('load-more').hidden=filtered.length<=limit;
@@ -99,6 +120,8 @@ function initMotion(){
   reduced.addEventListener('change',start);document.addEventListener('visibilitychange',start);start();
 }
 async function init() {
+  byId('install-platform').addEventListener('change',updateInstall);
+  byId('copy-command').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(byId('install-command').textContent);byId('copy-status').textContent='Copied command.';}catch(_){byId('copy-status').textContent='Select and copy the command manually.';}});
   updateTheme(document.documentElement.dataset.theme==='light'?'light':'dark');
   byId('theme-toggle').addEventListener('click',()=>updateTheme(document.documentElement.dataset.theme==='dark'?'light':'dark'));
   byId('dialog-close').addEventListener('click',()=>byId('skill-dialog').close());
@@ -111,13 +134,14 @@ async function init() {
     const catalog = await response.json();
     skills = catalog.skills;
     byId('total').textContent = skills.length;
+    byId('discovery-note').textContent=skills.filter(s=>s.platforms.codex==='discovery-verified').length+' of '+skills.length+' packages have Codex CLI discovery evidence.';
     byId('categories').textContent = new Set(skills.map(s => s.category)).size;
     byId('preview-count').textContent = skills.filter(isPreview).length;
     byId('version').textContent = 'v'+catalog.version;
-    options('category',skills.map(s => s.category));options('license',skills.map(s => s.license));
+    options('category',skills.map(s => s.category));options('license',skills.map(s => s.license));initTopics();
     for (const id of ['query','category','compat','license','review','sort']) byId(id).addEventListener(id==='query'?'input':'change',()=>{limit=24;render();});
     byId('load-more').addEventListener('click',()=>{limit+=24;render();});
-    byId('reset').addEventListener('click',() => {for(const id of ['query','category','compat','license','review'])byId(id).value='';byId('sort').value='name';limit=24;render();byId('query').focus()});
+    byId('reset').addEventListener('click',() => {for(const id of ['query','category','compat','license','review'])byId(id).value='';byId('sort').value='relevance';limit=24;render();byId('query').focus()});
     render();
   } catch (error) {
     byId('status').textContent='Unable to load the catalog. Try refreshing or use GitHub.';

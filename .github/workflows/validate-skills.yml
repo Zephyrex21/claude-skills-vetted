@@ -8,7 +8,11 @@ permissions:
   contents: read
 jobs:
   validate:
-    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -20,7 +24,8 @@ jobs:
       - run: python scripts/validate_skills.py
       - run: python -m unittest discover -s tests
       - run: python scripts/build_site.py
-      - run: for file in site/*.js; do node --check "$file" || exit 1; done
+      - shell: bash
+        run: for file in site/*.js; do node --check "$file" || exit 1; done
   release:
     needs: validate
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'

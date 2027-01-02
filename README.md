@@ -15,7 +15,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the vetting checklist, [SECURITY.md](
 
 A machine-readable index of every skill — name, description, category, compatibility, license, source — is available in [`catalog.json`](catalog.json).
 
-**Using Claude Code instead of claude.ai?** Run `./scripts/install-claude-code.sh --list` to see everything, or `./scripts/install-claude-code.sh <name>` to install specific skills straight into `~/.claude/skills/`.
+**Using a local agent?** Run `python scripts/install_skill.py --list` to see available skills. See [platform installation commands](PLATFORMS.md) for Claude Code, Codex and Antigravity; the installer refuses overwrites and requires explicit preview acknowledgement.
 
 ## Contents
 
@@ -34,7 +34,7 @@ This repo exists to fix both problems:
 - Original curated entries were reviewed under the original vetting workflow. New previews are source-pinned, license-checked and statically screened, not promoted to fully vetted until the review and runtime checklist is complete.
 - New previews retain upstream resources, including optional scripts; their provenance notes describe modifications and known limitations.
 - Every skill's frontmatter has been **checked against claude.ai's upload requirements** (only `name`, `description`, `license`, `compatibility`, `metadata`, `allowed-tools` are allowed — extra fields like `version`/`author`/`tags` will reject the upload).
-- Every skill is labeled with its curated Claude compatibility classification. Codex and Antigravity labels describe package format validation, not runtime testing.
+- Every skill is labeled with its curated Claude compatibility classification. All 100 packages have a recorded Codex CLI metadata discovery check; Antigravity and Claude are not newly runtime-tested. See [platform evidence](PLATFORMS.md).
 
 ## How to use a skill
 

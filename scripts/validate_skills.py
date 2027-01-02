@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Validate catalog, skill manifests and exact ZIP contents without executing skills."""
 import json
+import hashlib
 import re
 import stat
 import sys
@@ -125,6 +126,8 @@ def validate(root=ROOT):
     readme = (root/'README.md').read_text(encoding='utf-8')
     require(set(re.findall(r'\[\x60([^\x60]+)\x60\]\(skills/[^)]+\)', readme)) == dirs, 'README skill list differs')
     require(f'skills-{len(names)}-' in readme, 'README skill badge differs')
+    evidence_path = root/'evidence'/'codex-discovery.json'
+    evidence = json.loads(evidence_path.read_text(encoding='utf-8')) if evidence_path.is_file() else {}
     for skill in skills:
         name = skill['name']
         folder = root/'skills'/name
@@ -134,8 +137,17 @@ def validate(root=ROOT):
         require(skill['compatibility'] in {'green','yellow','blue'}, f'{name}: invalid compatibility')
         require(skill['download'] == f'downloads/{name}.zip', f'{name}: invalid download')
         require(skill['source_url'].startswith('https://github.com/'), f'{name}: source URL')
-        require(skill.get('platforms') == {'codex':'format-validated','antigravity':'format-validated'},
-                f'{name}: runtime status requires a separate evidence review')
+        platforms = skill.get('platforms', {})
+        require(set(platforms) == {'codex', 'antigravity'} and
+                platforms['codex'] in {'format-validated', 'discovery-verified'} and
+                platforms['antigravity'] == 'format-validated',
+                f'{name}: unsupported platform status')
+        if platforms['codex'] == 'discovery-verified':
+            digest = hashlib.sha256((root/'downloads'/f'{name}.zip').read_bytes()).hexdigest()
+            require(evidence.get('method') == 'Codex app-server skills/list; no model calls'
+                    and bool(evidence.get('cli_version'))
+                    and evidence.get('skills', {}).get(name) == digest,
+                    f'{name}: stale or missing Codex discovery evidence')
         check_preview(skill, folder)
         check_archive(root/'downloads'/f'{name}.zip', folder)
     return len(names)

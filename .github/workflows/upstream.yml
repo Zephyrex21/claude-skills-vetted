@@ -1,0 +1,28 @@
+name: Monitor pinned upstream skills
+on:
+  schedule:
+    - cron: '23 5 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: upstream-monitor
+  cancel-in-progress: false
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Compare pinned directories with default branches
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/check_upstream.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: upstream-report
+          path: upstream-report.json
+          if-no-files-found: warn

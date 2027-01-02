@@ -1,21 +1,40 @@
-# Platform compatibility
+# Platform compatibility and installation
 
-SkillVault packages use the Agent Skills directory format: a named folder with a SKILL.md manifest and optional resources. The validator checks the manifest, catalog, license presence, exact archive contents, and source metadata for previews. See [VETTING.md](VETTING.md) for the distinction between source-screened previews and the original collection. It does not prove runtime behavior or safety.
+SkillVault uses the Agent Skills directory format. A package is a named folder containing SKILL.md and resources. Review the source and license before installing; no installer runs skill instructions or helper scripts.
 
-| Platform | Status | Setup |
-| --- | --- | --- |
-| Claude.ai | Existing curated green/yellow/blue classification | Upload the skill ZIP in settings where supported |
-| Claude Code | Existing local installation workflow | Copy the skill directory to ~/.claude/skills/ |
-| Codex | Format validated; runtime untested | Copy the skill directory into ~/.codex/skills/ for personal use |
-| Google Antigravity | Format validated; runtime untested | Copy the skill directory into ~/.gemini/config/skills/ or workspace .agents/skills/ |
+| Platform | User scope | Workspace scope | Evidence |
+| --- | --- | --- | --- |
+| Claude Code | ~/.claude/skills/ | .claude/skills/ | Package/layout checks; agent runtime untested |
+| Codex | ~/.agents/skills/ | .agents/skills/ | All 100 discovered by Codex CLI 0.172.0-alpha.2 on Linux (workspace scope); model activation untested |
+| Google Antigravity | ~/.gemini/config/skills/ | .agents/skills/ | Package/layout checks; agent runtime untested |
+| Claude.ai | Upload ZIP via settings where supported | Not applicable | Original compatibility labels are guidance, not fresh runtime results |
 
-On Windows, the tilde denotes your user profile. Copy the directory itself, not just SKILL.md. Review every skill and its license before installing. Some skills require tools, credentials, packages, or manual setup that may not exist in your agent environment. Avoid enabling all skills blindly.
+## Install a single skill
 
-## Reproducible verification
+Clone or update the repository, then open a terminal in its root:
 
-1. Run `python -m pip install -r requirements-dev.txt` and `python scripts/validate_skills.py`.
-2. Install a single skill in the target platform, restart/reload it as necessary, and confirm it is discoverable.
-3. Ask a matching task and an unrelated task; record whether the intended skill activates and whether its tools work.
-4. Record the platform/version, skill commit, prompts (without private data), expected/observed results, date, and any limitations in a PR before changing the runtime status.
+```sh
+git clone https://github.com/Zephyrex21/claude-skills-vetted.git
+cd claude-skills-vetted
+python -m pip install -r requirements-dev.txt
+python scripts/install_skill.py --list
+```
 
-Official references: [Codex skills testing](https://developers.openai.com/blog/eval-skills), [Antigravity agent skills](https://antigravity.google/docs/skills/), [Agent Skills specification](https://agentskills.io/specification).
+Use these commands (also suitable for Windows PowerShell with Python installed):
+
+```sh
+python scripts/install_skill.py test-driven-development --platform claude-code --scope user
+python scripts/install_skill.py test-driven-development --platform codex --scope user
+python scripts/install_skill.py test-driven-development --platform antigravity --scope user
+```
+
+Choose one platform. For project-only installation, replace `--scope user` with `--scope workspace --workspace PATH_TO_PROJECT`. Codex and Antigravity share the documented .agents/skills location, so do not install the same skill twice there. The installer checks package contents, refuses existing destinations, and requires `--allow-preview` for source-screened previews. Only add that flag after reviewing the specific preview. It does not install dependencies, authenticate with services or run code. Manually copy the complete skill folder if you prefer. For Claude.ai, inspect the skill then upload the ZIP in settings when your account supports it.
+
+## Evidence and how to reproduce
+
+- Run `python scripts/validate_skills.py` and `python -m unittest discover -s tests`. The test suite verifies all 100 package copies in all three platform layouts and both scopes. CI runs on Linux, Windows and macOS.
+- With Codex CLI installed, run `python scripts/check_codex_discovery.py --output discovery-local.json`. It creates a temporary home/workspace, installs the packages, and requests their metadata from the real app-server. No prompts, model calls or skill code execution. The checked-in [discovery record](evidence/codex-discovery.json) binds the results to ZIP SHA-256 hashes; a changed ZIP must be retested or downgraded.
+- For actual behavior, install **one** manually reviewed skill into a clean agent environment. Check its skill listing, then run a matching task and an unrelated task. Use synthetic data and mock services. Record observed behavior, relevant dependencies, versions, cost and limitations; see [VETTING.md](VETTING.md).
+- No Claude/Antigravity runtime was available for this release. No preview was promoted based on discovery alone.
+
+Official references: [Claude Code](https://code.claude.com/docs/en/skills), [Codex](https://developers.openai.com/codex/skills), [Antigravity](https://antigravity.google/docs/skills/), [Agent Skills specification](https://agentskills.io/specification).

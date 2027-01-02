@@ -2,6 +2,14 @@
 
 All notable changes to this repo are tracked here. Format loosely follows [Keep a Changelog](https://keepachangelog.com/).
 
+## [2.1.0] — 2027-01-02
+
+- Verified metadata discovery of all 100 packages with Codex CLI 0.172.0-alpha.2 on Linux; evidence bound to ZIP checksums.
+- Added non-executing, no-overwrite installer for Claude Code, Codex and Antigravity; cross-OS CI and layout tests.
+- Added weekly upstream directory-drift reports (no automatic imports).
+- Added task/category recommendations, relevance ranking, related skills, and platform-specific install commands to the website.
+- All 57 previews remain previews; no actual agent task execution or completed full manual review is claimed.
+
 ## [2.0.0] — 2027-01-02
 
 ### Added

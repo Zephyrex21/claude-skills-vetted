@@ -22,4 +22,12 @@ Static screening checked for credential-like strings, obvious remote shell pipel
 - Exercise local helpers using synthetic data or mock services after review; never use production secrets or unapproved paid compute.
 - Record platform-specific limitations and security findings in a PR. Do not mark any preview fully vetted solely on the basis of CI.
 
-The catalog's Claude labels are conservative guidance-based estimates for previews. The Codex and Antigravity labels describe format validation only. No new package was executed as part of this intake. Inspect the source and license before installation.
+The catalog's Claude labels are conservative guidance-based estimates for previews. The Codex and Antigravity labels initially described format validation only; see the v2.1.0 evidence below for discovery results. No new package was executed as part of this intake. Inspect the source and license before installation.
+
+## v2.1.0 evidence and review queue
+
+All 100 packages passed metadata discovery using the actual Codex CLI on Linux in a temporary workspace. The [evidence](evidence/codex-discovery.json) records the CLI version and package hashes; the validator rejects stale claims. This is **discovery only**, not model activation, task completion, runtime safety or a manual review. Claude Code, Claude.ai and Antigravity behavior testing remains outstanding. All 57 previews retain their preview designation.
+
+For each candidate promotion, attach a review record with name, ZIP SHA-256, reviewer, date, complete file review outcome, dependencies/permissions, matching prompt and unrelated prompt, expected and observed behavior for each tested platform, fixture/command outcome and limitations. Do not include credentials or private data. Obtain maintainer review before modifying the status.
+
+Weekly upstream monitoring compares pinned directory entries (including child-tree hashes) to the source repository's default branch. It reports drift/unavailability in Actions and an artifact, never modifying packages automatically. Original entries without pinned directory provenance are reported as unpinned rather than silently treated as current. Repository-level license changes outside the skill directory are not covered; recheck the license during review.
