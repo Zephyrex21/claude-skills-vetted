@@ -2,6 +2,13 @@
 
 All notable changes to this repo are tracked here. Format loosely follows [Keep a Changelog](https://keepachangelog.com/).
 
+## [2.0.0] — 2027-01-02
+
+### Added
+- 20 source-screened preview packages; collection total 100.
+- Pinned upstream source and license, package checks, explicit preview status and per-skill provenance. Runtime and full manual vetting pending.
+- Skills: `wcag-audit-patterns`, `nextjs-app-router-patterns`, `react-state-management`, `tailwind-design-system`, `error-handling-patterns`, `git-advanced-workflows`, `dependency-upgrade`, `typescript-advanced-types`, `architecture-decision-records`, `openapi-spec-generation`, `airflow-dag-patterns`, `data-quality-frameworks`, `dbt-transformation-patterns`, `spark-optimization`, `llm-evaluation`, `embedding-strategies`, `hybrid-search-implementation`, `faiss`, `chroma`, `vllm`.
+
 ## [1.5.0] — 2027-01-02
 
 ### Added

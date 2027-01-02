@@ -1,13 +1,13 @@
 # SkillVault
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
-![Skills](https://img.shields.io/badge/skills-80-brightgreen.svg)
+![Skills](https://img.shields.io/badge/skills-100-brightgreen.svg)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-orange.svg)
 ![Validate Skills](https://github.com/Zephyrex21/claude-skills-vetted/actions/workflows/validate-skills.yml/badge.svg)
 ![Stars](https://img.shields.io/github/stars/Zephyrex21/claude-skills-vetted?style=flat)
 ![Last Commit](https://img.shields.io/github/last-commit/Zephyrex21/claude-skills-vetted)
 
-A collection of 80 AI agent skill packages: 43 previously curated skills and 37 source-screened previews. All packages are structurally validated; full manual vetting and runtime testing of new previews are outstanding.
+A collection of 100 AI agent skill packages: 43 previously curated skills and 57 source-screened previews. All packages are structurally validated; full manual vetting and runtime testing of new previews are outstanding.
 
 Explore the [catalog](catalog.json), [platform installation guide](PLATFORMS.md), and [contributors](CONTRIBUTORS.md). Browse the [live SkillVault website](https://zephyrex21.github.io/claude-skills-vetted/) for search, filters and downloads.
 
@@ -158,9 +158,18 @@ These additions are **not yet fully vetted**: package structure, source revision
 
 | Skill | Compat | Category | Upstream | License |
 |---|---|---|---|---|
+| [`airflow-dag-patterns`](skills/airflow-dag-patterns) | 🟡 | Data engineering | [wshobson/agents](https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/data-engineering/skills/airflow-dag-patterns) | MIT |
 | [`api-design-principles`](skills/api-design-principles) | 🟡 | Database / backend | [wshobson/agents](https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/backend-development/skills/api-design-principles) | MIT |
+| [`architecture-decision-records`](skills/architecture-decision-records) | 🟡 | Engineering discipline | [wshobson/agents](https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/documentation-generation/skills/architecture-decision-records) | MIT |
+| [`chroma`](skills/chroma) | 🟡 | AI/ML | [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs/tree/773a52944ba4747a18bd4ae9ade53fff041adcbc/15-rag/chroma) | MIT |
 | [`cli-creator`](skills/cli-creator) | 🔵 | Engineering discipline | [openai/skills](https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/cli-creator) | Apache-2.0 |
+| [`data-quality-frameworks`](skills/data-quality-frameworks) | 🟡 | Data engineering | [wshobson/agents](https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/data-engineering/skills/data-quality-frameworks) | MIT |
+| [`dbt-transformation-patterns`](skills/dbt-transformation-patterns) | 🟡 | Data engineering | [wshobson/agents](https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/data-engineering/skills/dbt-transformation-patterns) | MIT |
+| [`dependency-upgrade`](skills/dependency-upgrade) | 🟡 | Engineering discipline | [wshobson/agents](https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/framework-migration/skills/dependency-upgrade) | MIT |
 | [`durable-objects`](skills/durable-objects) | 🟡 | DevOps / deployment | [cloudflare/skills](https://github.com/cloudflare/skills/tree/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/durable-objects) | Apache-2.0 |
+| [`embedding-strategies`](skills/embedding-strategies) | 🟡 | AI/ML | [wshobson/agents](https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/llm-application-dev/skills/embedding-strategies) | MIT |
+| [`error-handling-patterns`](skills/error-handling-patterns) | 🟡 | Engineering discipline | [wshobson/agents](https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/developer-essentials/skills/error-handling-patterns) | MIT |
+| [`faiss`](skills/faiss) | 🟡 | AI/ML | [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs/tree/773a52944ba4747a18bd4ae9ade53fff041adcbc/15-rag/faiss) | MIT |
 | [`fastapi-templates`](skills/fastapi-templates) | 🟡 | Database / backend | [wshobson/agents](https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/api-scaffolding/skills/fastapi-templates) | MIT |
 | [`frontend-design`](skills/frontend-design) | 🟡 | Design / frontend | [anthropics/skills](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design) | Apache-2.0 |
 | [`gemini-api-dev`](skills/gemini-api-dev) | 🟡 | AI/ML | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills/tree/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/skills/gemini-api-dev) | Apache-2.0 |
@@ -168,6 +177,7 @@ These additions are **not yet fully vetted**: package structure, source revision
 | [`gemini-live-api-dev`](skills/gemini-live-api-dev) | 🟡 | AI/ML | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills/tree/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/skills/gemini-live-api-dev) | Apache-2.0 |
 | [`gh-address-comments`](skills/gh-address-comments) | 🔵 | Engineering discipline | [openai/skills](https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/gh-address-comments) | Apache-2.0 |
 | [`gh-fix-ci`](skills/gh-fix-ci) | 🔵 | DevOps / deployment | [openai/skills](https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/gh-fix-ci) | Apache-2.0 |
+| [`git-advanced-workflows`](skills/git-advanced-workflows) | 🟡 | Engineering discipline | [wshobson/agents](https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/developer-essentials/skills/git-advanced-workflows) | MIT |
 | [`hf-cli`](skills/hf-cli) | 🔵 | AI/ML | [huggingface/skills](https://github.com/huggingface/skills/tree/a59341a672191f53d63157755606af3c3c3b2194/skills/hf-cli) | Apache-2.0 |
 | [`hf-mem`](skills/hf-mem) | 🟡 | AI/ML | [huggingface/skills](https://github.com/huggingface/skills/tree/a59341a672191f53d63157755606af3c3c3b2194/skills/hf-mem) | Apache-2.0 |
 | [`huggingface-datasets`](skills/huggingface-datasets) | 🟡 | AI/ML | [huggingface/skills](https://github.com/huggingface/skills/tree/a59341a672191f53d63157755606af3c3c3b2194/skills/huggingface-datasets) | Apache-2.0 |
@@ -175,22 +185,32 @@ These additions are **not yet fully vetted**: package structure, source revision
 | [`huggingface-papers`](skills/huggingface-papers) | 🟡 | AI/ML | [huggingface/skills](https://github.com/huggingface/skills/tree/a59341a672191f53d63157755606af3c3c3b2194/skills/huggingface-papers) | Apache-2.0 |
 | [`huggingface-spaces`](skills/huggingface-spaces) | 🔵 | AI/ML | [huggingface/skills](https://github.com/huggingface/skills/tree/a59341a672191f53d63157755606af3c3c3b2194/skills/huggingface-spaces) | Apache-2.0 |
 | [`huggingface-trackio`](skills/huggingface-trackio) | 🟡 | AI/ML | [huggingface/skills](https://github.com/huggingface/skills/tree/a59341a672191f53d63157755606af3c3c3b2194/skills/huggingface-trackio) | Apache-2.0 |
+| [`hybrid-search-implementation`](skills/hybrid-search-implementation) | 🟡 | AI/ML | [wshobson/agents](https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/llm-application-dev/skills/hybrid-search-implementation) | MIT |
 | [`jupyter-notebook`](skills/jupyter-notebook) | 🔵 | Engineering discipline | [openai/skills](https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/jupyter-notebook) | Apache-2.0 |
+| [`llm-evaluation`](skills/llm-evaluation) | 🟡 | AI/ML | [wshobson/agents](https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/llm-application-dev/skills/llm-evaluation) | MIT |
 | [`mcp-builder`](skills/mcp-builder) | 🟡 | AI/ML agent frameworks | [anthropics/skills](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/mcp-builder) | Apache-2.0 |
 | [`netlify-deploy`](skills/netlify-deploy) | 🔵 | DevOps / deployment | [openai/skills](https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/netlify-deploy) | Apache-2.0 |
+| [`nextjs-app-router-patterns`](skills/nextjs-app-router-patterns) | 🟡 | Design / frontend | [wshobson/agents](https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/frontend-mobile-development/skills/nextjs-app-router-patterns) | MIT |
+| [`openapi-spec-generation`](skills/openapi-spec-generation) | 🟡 | Engineering discipline | [wshobson/agents](https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/documentation-generation/skills/openapi-spec-generation) | MIT |
 | [`postgresql-table-design`](skills/postgresql-table-design) | 🟡 | Database / backend | [wshobson/agents](https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/database-design/skills/postgresql-table-design) | MIT |
+| [`react-state-management`](skills/react-state-management) | 🟡 | Design / frontend | [wshobson/agents](https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/frontend-mobile-development/skills/react-state-management) | MIT |
 | [`render-deploy`](skills/render-deploy) | 🔵 | DevOps / deployment | [openai/skills](https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/render-deploy) | Apache-2.0 |
 | [`ruff`](skills/ruff) | 🟡 | Engineering discipline | [astral-sh/agent-plugins](https://github.com/astral-sh/agent-plugins/tree/5909ea5a409ca1c5cd089c5129fcd0c3467cf67f/plugins/astral/skills/ruff) | MIT |
 | [`security-best-practices`](skills/security-best-practices) | 🟡 | Security | [openai/skills](https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/security-best-practices) | Apache-2.0 |
 | [`security-threat-model`](skills/security-threat-model) | 🔵 | Security | [openai/skills](https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/security-threat-model) | Apache-2.0 |
 | [`skill-creator`](skills/skill-creator) | 🔵 | Planning & workflow | [anthropics/skills](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/skill-creator) | Apache-2.0 |
+| [`spark-optimization`](skills/spark-optimization) | 🟡 | Data engineering | [wshobson/agents](https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/data-engineering/skills/spark-optimization) | MIT |
 | [`sql-optimization-patterns`](skills/sql-optimization-patterns) | 🟡 | Database / backend | [wshobson/agents](https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/developer-essentials/skills/sql-optimization-patterns) | MIT |
 | [`supabase-postgres-best-practices`](skills/supabase-postgres-best-practices) | 🟡 | Database / backend | [supabase/agent-skills](https://github.com/supabase/agent-skills/tree/c9be0e931b7930f7d02126d04774d904c381e7d7/skills/supabase-postgres-best-practices) | MIT |
+| [`tailwind-design-system`](skills/tailwind-design-system) | 🟡 | Design / frontend | [wshobson/agents](https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/frontend-mobile-development/skills/tailwind-design-system) | MIT |
 | [`train-sentence-transformers`](skills/train-sentence-transformers) | 🟡 | AI/ML | [huggingface/skills](https://github.com/huggingface/skills/tree/a59341a672191f53d63157755606af3c3c3b2194/skills/train-sentence-transformers) | Apache-2.0 |
 | [`transformers-js`](skills/transformers-js) | 🟡 | AI/ML | [huggingface/skills](https://github.com/huggingface/skills/tree/a59341a672191f53d63157755606af3c3c3b2194/skills/transformers-js) | Apache-2.0 |
 | [`trl-training`](skills/trl-training) | 🟡 | AI/ML | [huggingface/skills](https://github.com/huggingface/skills/tree/a59341a672191f53d63157755606af3c3c3b2194/skills/trl-training) | Apache-2.0 |
 | [`ty`](skills/ty) | 🟡 | Engineering discipline | [astral-sh/agent-plugins](https://github.com/astral-sh/agent-plugins/tree/5909ea5a409ca1c5cd089c5129fcd0c3467cf67f/plugins/astral/skills/ty) | MIT |
+| [`typescript-advanced-types`](skills/typescript-advanced-types) | 🟡 | Engineering discipline | [wshobson/agents](https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/javascript-typescript/skills/typescript-advanced-types) | MIT |
 | [`uv`](skills/uv) | 🟡 | Engineering discipline | [astral-sh/agent-plugins](https://github.com/astral-sh/agent-plugins/tree/5909ea5a409ca1c5cd089c5129fcd0c3467cf67f/plugins/astral/skills/uv) | MIT |
+| [`vllm`](skills/vllm) | 🟡 | AI/ML | [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs/tree/773a52944ba4747a18bd4ae9ade53fff041adcbc/12-inference-serving/vllm) | MIT |
+| [`wcag-audit-patterns`](skills/wcag-audit-patterns) | 🟡 | Design / frontend | [wshobson/agents](https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/accessibility-compliance/skills/wcag-audit-patterns) | MIT |
 | [`web-perf`](skills/web-perf) | 🔵 | DevOps / deployment | [cloudflare/skills](https://github.com/cloudflare/skills/tree/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/web-perf) | Apache-2.0 |
 | [`workers-best-practices`](skills/workers-best-practices) | 🟡 | DevOps / deployment | [cloudflare/skills](https://github.com/cloudflare/skills/tree/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/workers-best-practices) | Apache-2.0 |
 | [`workers-profiling`](skills/workers-profiling) | 🔵 | DevOps / deployment | [cloudflare/skills](https://github.com/cloudflare/skills/tree/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/workers-profiling) | Apache-2.0 |

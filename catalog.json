@@ -1,9 +1,28 @@
 {
   "repo": "claude-skills-vetted",
-  "version": "1.5.0",
-  "skill_count": 80,
+  "version": "2.0.0",
+  "skill_count": 100,
   "generated_note": "Claude labels are guidance-based classifications; new source-screened previews have not completed runtime or full manual reviews. Codex and Antigravity are format-validated only.",
   "skills": [
+    {
+      "name": "airflow-dag-patterns",
+      "description": "Build production Apache Airflow DAGs with best practices for operators, sensors, testing, and deployment. Use when creating data pipelines, orchestrating workflows, or scheduling batch jobs.",
+      "category": "Data engineering",
+      "compatibility": "yellow",
+      "source_repo": "wshobson/agents",
+      "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/data-engineering/skills/airflow-dag-patterns",
+      "license": "MIT",
+      "download": "downloads/airflow-dag-patterns.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "source_path": "plugins/data-engineering/skills/airflow-dag-patterns",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "2.0.0"
+    },
     {
       "name": "api-design-principles",
       "description": "Master REST and GraphQL API design principles to build intuitive, scalable, and maintainable APIs that delight developers. Use when designing new APIs, reviewing API specifications, or establishing API design standards.",
@@ -22,6 +41,25 @@
       "source_path": "plugins/backend-development/skills/api-design-principles",
       "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
       "added_in": "1.5.0"
+    },
+    {
+      "name": "architecture-decision-records",
+      "description": "Write and maintain Architecture Decision Records (ADRs) following best practices for technical decision documentation. Use when documenting significant technical decisions, reviewing past architectural choices, or establishing decision processes.",
+      "category": "Engineering discipline",
+      "compatibility": "yellow",
+      "source_repo": "wshobson/agents",
+      "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/documentation-generation/skills/architecture-decision-records",
+      "license": "MIT",
+      "download": "downloads/architecture-decision-records.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "source_path": "plugins/documentation-generation/skills/architecture-decision-records",
+      "review_note": "Upstream contains illustrative relative ADR links representing example project files, not packaged assets.",
+      "added_in": "2.0.0"
     },
     {
       "name": "auth-implementation-patterns",
@@ -50,6 +88,25 @@
         "codex": "format-validated",
         "antigravity": "format-validated"
       }
+    },
+    {
+      "name": "chroma",
+      "description": "Open-source embedding database for AI applications. Store embeddings and metadata, perform vector and full-text search, filter by metadata. Simple 4-function API. Scales from notebooks to production clusters. Use for semantic search, RAG applications, or document retrieval. Best for local development and open-source projects.",
+      "category": "AI/ML",
+      "compatibility": "yellow",
+      "source_repo": "Orchestra-Research/AI-Research-SKILLs",
+      "source_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/tree/773a52944ba4747a18bd4ae9ade53fff041adcbc/15-rag/chroma",
+      "license": "MIT",
+      "download": "downloads/chroma.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+      "source_path": "15-rag/chroma",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "2.0.0"
     },
     {
       "name": "ci-cd-pipelines",
@@ -141,6 +198,63 @@
       }
     },
     {
+      "name": "data-quality-frameworks",
+      "description": "Implement data quality validation with Great Expectations, dbt tests, and data contracts. Use when building data quality pipelines, implementing validation rules, or establishing data contracts.",
+      "category": "Data engineering",
+      "compatibility": "yellow",
+      "source_repo": "wshobson/agents",
+      "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/data-engineering/skills/data-quality-frameworks",
+      "license": "MIT",
+      "download": "downloads/data-quality-frameworks.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "source_path": "plugins/data-engineering/skills/data-quality-frameworks",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "2.0.0"
+    },
+    {
+      "name": "dbt-transformation-patterns",
+      "description": "Master dbt (data build tool) for analytics engineering with model organization, testing, documentation, and incremental strategies. Use when building data transformations, creating data models, or implementing analytics engineering best practices.",
+      "category": "Data engineering",
+      "compatibility": "yellow",
+      "source_repo": "wshobson/agents",
+      "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/data-engineering/skills/dbt-transformation-patterns",
+      "license": "MIT",
+      "download": "downloads/dbt-transformation-patterns.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "source_path": "plugins/data-engineering/skills/dbt-transformation-patterns",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "2.0.0"
+    },
+    {
+      "name": "dependency-upgrade",
+      "description": "Manage major dependency version upgrades with compatibility analysis, staged rollout, and comprehensive testing. Use when upgrading framework versions, updating major dependencies, or managing breaking changes in libraries.",
+      "category": "Engineering discipline",
+      "compatibility": "yellow",
+      "source_repo": "wshobson/agents",
+      "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/framework-migration/skills/dependency-upgrade",
+      "license": "MIT",
+      "download": "downloads/dependency-upgrade.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "source_path": "plugins/framework-migration/skills/dependency-upgrade",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "2.0.0"
+    },
+    {
       "name": "design-studio",
       "description": "Produce thoughtful, high-fidelity design artifacts in HTML — landing pages, slide decks, interactive prototypes, animated videos, posters, wireframes, and visual explorations. Use whenever the user asks to design, mock up, prototype, visualize, storyboard, or explore UI options — including phrases l",
       "category": "Design / frontend",
@@ -202,6 +316,44 @@
       "added_in": "1.5.0"
     },
     {
+      "name": "embedding-strategies",
+      "description": "Select and optimize embedding models for semantic search and RAG applications. Use when choosing embedding models, implementing chunking strategies, or optimizing embedding quality for specific domains.",
+      "category": "AI/ML",
+      "compatibility": "yellow",
+      "source_repo": "wshobson/agents",
+      "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/llm-application-dev/skills/embedding-strategies",
+      "license": "MIT",
+      "download": "downloads/embedding-strategies.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "source_path": "plugins/llm-application-dev/skills/embedding-strategies",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "2.0.0"
+    },
+    {
+      "name": "error-handling-patterns",
+      "description": "Master error handling patterns across languages including exceptions, Result types, error propagation, and graceful degradation to build resilient applications. Use when implementing error handling, designing APIs, or improving application reliability.",
+      "category": "Engineering discipline",
+      "compatibility": "yellow",
+      "source_repo": "wshobson/agents",
+      "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/developer-essentials/skills/error-handling-patterns",
+      "license": "MIT",
+      "download": "downloads/error-handling-patterns.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "source_path": "plugins/developer-essentials/skills/error-handling-patterns",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "2.0.0"
+    },
+    {
       "name": "executing-plans",
       "description": "Use when you have a written implementation plan to execute in a separate session with review checkpoints",
       "category": "Planning & workflow",
@@ -214,6 +366,25 @@
         "codex": "format-validated",
         "antigravity": "format-validated"
       }
+    },
+    {
+      "name": "faiss",
+      "description": "Facebook's library for efficient similarity search and clustering of dense vectors. Supports billions of vectors, GPU acceleration, and various index types (Flat, IVF, HNSW). Use for fast k-NN search, large-scale vector retrieval, or when you need pure similarity search without metadata. Best for high-performance applications.",
+      "category": "AI/ML",
+      "compatibility": "yellow",
+      "source_repo": "Orchestra-Research/AI-Research-SKILLs",
+      "source_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/tree/773a52944ba4747a18bd4ae9ade53fff041adcbc/15-rag/faiss",
+      "license": "MIT",
+      "download": "downloads/faiss.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+      "source_path": "15-rag/faiss",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "2.0.0"
     },
     {
       "name": "fastapi-templates",
@@ -349,6 +520,25 @@
       "added_in": "1.5.0"
     },
     {
+      "name": "git-advanced-workflows",
+      "description": "Master advanced Git workflows including rebasing, cherry-picking, bisect, worktrees, and reflog to maintain clean history and recover from any situation. Use when managing complex Git histories, collaborating on feature branches, or troubleshooting repository issues.",
+      "category": "Engineering discipline",
+      "compatibility": "yellow",
+      "source_repo": "wshobson/agents",
+      "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/developer-essentials/skills/git-advanced-workflows",
+      "license": "MIT",
+      "download": "downloads/git-advanced-workflows.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "source_path": "plugins/developer-essentials/skills/git-advanced-workflows",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "2.0.0"
+    },
+    {
       "name": "hf-cli",
       "description": "Requires a terminal. Hugging Face Hub CLI (`hf`): download, upload and manage models, datasets, Spaces, buckets, repos, Jobs, papers, collections, discussions, webhooks and Inference Endpoints. Use whenever the user mentions hf, Hugging Face or huggingface-cli, or needs Hub storage or compute for checkpoints, data, agent traces, training or inference. Do not use without a terminal, or for Python code that only uses Hugging Face libraries without a Hub action.",
       "category": "AI/ML",
@@ -482,6 +672,25 @@
       "added_in": "1.4.0"
     },
     {
+      "name": "hybrid-search-implementation",
+      "description": "Combine vector and keyword search for improved retrieval. Use when implementing RAG systems, building search engines, or when neither approach alone provides sufficient recall.",
+      "category": "AI/ML",
+      "compatibility": "yellow",
+      "source_repo": "wshobson/agents",
+      "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/llm-application-dev/skills/hybrid-search-implementation",
+      "license": "MIT",
+      "download": "downloads/hybrid-search-implementation.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "source_path": "plugins/llm-application-dev/skills/hybrid-search-implementation",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "2.0.0"
+    },
+    {
       "name": "instructor",
       "description": "Extract structured data from LLM responses with Pydantic validation, retry failed extractions automatically, parse complex JSON with type safety, and stream partial results with Instructor - battle-tested structured output library",
       "category": "AI/ML agent frameworks",
@@ -585,6 +794,25 @@
       }
     },
     {
+      "name": "llm-evaluation",
+      "description": "Implement comprehensive evaluation strategies for LLM applications using automated metrics, human feedback, and benchmarking. Use when testing LLM performance, measuring AI application quality, or establishing evaluation frameworks.",
+      "category": "AI/ML",
+      "compatibility": "yellow",
+      "source_repo": "wshobson/agents",
+      "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/llm-application-dev/skills/llm-evaluation",
+      "license": "MIT",
+      "download": "downloads/llm-evaluation.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "source_path": "plugins/llm-application-dev/skills/llm-evaluation",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "2.0.0"
+    },
+    {
       "name": "mcp-builder",
       "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
       "category": "AI/ML agent frameworks",
@@ -635,6 +863,44 @@
       "source_path": "skills/.curated/netlify-deploy",
       "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
       "added_in": "1.5.0"
+    },
+    {
+      "name": "nextjs-app-router-patterns",
+      "description": "Master Next.js 14+ App Router with Server Components, streaming, parallel routes, and advanced data fetching. Use when building Next.js applications, implementing SSR/SSG, or optimizing React Server Components.",
+      "category": "Design / frontend",
+      "compatibility": "yellow",
+      "source_repo": "wshobson/agents",
+      "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/frontend-mobile-development/skills/nextjs-app-router-patterns",
+      "license": "MIT",
+      "download": "downloads/nextjs-app-router-patterns.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "source_path": "plugins/frontend-mobile-development/skills/nextjs-app-router-patterns",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "2.0.0"
+    },
+    {
+      "name": "openapi-spec-generation",
+      "description": "Generate and maintain OpenAPI 3.1 specifications from code, design-first specs, and validation patterns. Use when creating API documentation, generating SDKs, or ensuring API contract compliance.",
+      "category": "Engineering discipline",
+      "compatibility": "yellow",
+      "source_repo": "wshobson/agents",
+      "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/documentation-generation/skills/openapi-spec-generation",
+      "license": "MIT",
+      "download": "downloads/openapi-spec-generation.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "source_path": "plugins/documentation-generation/skills/openapi-spec-generation",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "2.0.0"
     },
     {
       "name": "pinecone-rag",
@@ -724,6 +990,25 @@
         "codex": "format-validated",
         "antigravity": "format-validated"
       }
+    },
+    {
+      "name": "react-state-management",
+      "description": "Master modern React state management with Redux Toolkit, Zustand, Jotai, and React Query. Use when setting up global state, managing server state, or choosing between state management solutions.",
+      "category": "Design / frontend",
+      "compatibility": "yellow",
+      "source_repo": "wshobson/agents",
+      "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/frontend-mobile-development/skills/react-state-management",
+      "license": "MIT",
+      "download": "downloads/react-state-management.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "source_path": "plugins/frontend-mobile-development/skills/react-state-management",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "2.0.0"
     },
     {
       "name": "receiving-code-review",
@@ -933,6 +1218,25 @@
       "added_in": "1.4.0"
     },
     {
+      "name": "spark-optimization",
+      "description": "Optimize Apache Spark jobs with partitioning, caching, shuffle optimization, and memory tuning. Use when improving Spark performance, debugging slow jobs, or scaling data processing pipelines.",
+      "category": "Data engineering",
+      "compatibility": "yellow",
+      "source_repo": "wshobson/agents",
+      "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/data-engineering/skills/spark-optimization",
+      "license": "MIT",
+      "download": "downloads/spark-optimization.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "source_path": "plugins/data-engineering/skills/spark-optimization",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "2.0.0"
+    },
+    {
       "name": "sql-optimization-patterns",
       "description": "Master SQL query optimization, indexing strategies, and EXPLAIN analysis to dramatically improve database performance and eliminate slow queries. Use when debugging slow queries, designing database schemas, or optimizing application performance.",
       "category": "Database / backend",
@@ -1011,6 +1315,25 @@
         "codex": "format-validated",
         "antigravity": "format-validated"
       }
+    },
+    {
+      "name": "tailwind-design-system",
+      "description": "Build scalable design systems with Tailwind CSS v4, design tokens, component libraries, and responsive patterns. Use when creating component libraries, implementing design systems, or standardizing UI patterns.",
+      "category": "Design / frontend",
+      "compatibility": "yellow",
+      "source_repo": "wshobson/agents",
+      "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/frontend-mobile-development/skills/tailwind-design-system",
+      "license": "MIT",
+      "download": "downloads/tailwind-design-system.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "source_path": "plugins/frontend-mobile-development/skills/tailwind-design-system",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "2.0.0"
     },
     {
       "name": "tech-resume-optimizer",
@@ -1117,6 +1440,25 @@
       "added_in": "1.4.0"
     },
     {
+      "name": "typescript-advanced-types",
+      "description": "Master TypeScript's advanced type system including generics, conditional types, mapped types, template literals, and utility types for building type-safe applications. Use when implementing complex type logic, creating reusable type utilities, or ensuring compile-time type safety in TypeScript projects.",
+      "category": "Engineering discipline",
+      "compatibility": "yellow",
+      "source_repo": "wshobson/agents",
+      "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/javascript-typescript/skills/typescript-advanced-types",
+      "license": "MIT",
+      "download": "downloads/typescript-advanced-types.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "source_path": "plugins/javascript-typescript/skills/typescript-advanced-types",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "2.0.0"
+    },
+    {
       "name": "uv",
       "description": "Guide for using uv, the Python package and project manager. Use this when working with Python projects, scripts, packages, or tools.",
       "category": "Engineering discipline",
@@ -1176,6 +1518,44 @@
         "codex": "format-validated",
         "antigravity": "format-validated"
       }
+    },
+    {
+      "name": "vllm",
+      "description": "Serves LLMs with high throughput using vLLM's PagedAttention and continuous batching. Use when deploying production LLM APIs, optimizing inference latency/throughput, or serving models with limited GPU memory. Supports OpenAI-compatible endpoints, quantization (GPTQ/AWQ/FP8), and tensor parallelism.",
+      "category": "AI/ML",
+      "compatibility": "yellow",
+      "source_repo": "Orchestra-Research/AI-Research-SKILLs",
+      "source_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/tree/773a52944ba4747a18bd4ae9ade53fff041adcbc/12-inference-serving/vllm",
+      "license": "MIT",
+      "download": "downloads/vllm.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+      "source_path": "12-inference-serving/vllm",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "2.0.0"
+    },
+    {
+      "name": "wcag-audit-patterns",
+      "description": "Conduct WCAG 2.2 accessibility audits with automated testing, manual verification, and remediation guidance. Use when auditing websites for accessibility, fixing WCAG violations, or implementing accessible design patterns.",
+      "category": "Design / frontend",
+      "compatibility": "yellow",
+      "source_repo": "wshobson/agents",
+      "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/accessibility-compliance/skills/wcag-audit-patterns",
+      "license": "MIT",
+      "download": "downloads/wcag-audit-patterns.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      },
+      "review_status": "source-screened-preview",
+      "source_revision": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "source_path": "plugins/accessibility-compliance/skills/wcag-audit-patterns",
+      "review_note": "Examples may require local tooling, packages, credentials, external APIs or paid compute. Use isolated environments; inspect any executable examples before running.",
+      "added_in": "2.0.0"
     },
     {
       "name": "web-design-guidelines",
