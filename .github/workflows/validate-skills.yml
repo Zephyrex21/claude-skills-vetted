@@ -1,143 +1,47 @@
 name: Validate Skills
-
 on:
   pull_request:
-    paths:
-      - 'skills/**'
-      - 'downloads/**'
   push:
     branches: [main]
-    paths:
-      - 'skills/**'
-      - 'downloads/**'
-  workflow_dispatch: {}
-
+  workflow_dispatch:
+permissions:
+  contents: read
 jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
-      - name: Check every skill has a SKILL.md
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-dev.txt
+      - run: python scripts/validate_skills.py
+      - run: python -m unittest discover -s tests
+      - run: python scripts/build_site.py
+      - run: node --check site/app.js
+  release:
+    needs: validate
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Publish versioned catalog release if new
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          fail=0
-          for dir in skills/*/; do
-            name=$(basename "$dir")
-            if [ ! -f "$dir/SKILL.md" ]; then
-              echo "::error::skills/$name is missing SKILL.md"
-              fail=1
-            fi
-          done
-          exit $fail
-
-      - name: Check every skill has a LICENSE
-        run: |
-          fail=0
-          for dir in skills/*/; do
-            name=$(basename "$dir")
-            if [ ! -f "$dir/LICENSE" ]; then
-              echo "::error::skills/$name is missing a LICENSE file — every skill must carry attribution"
-              fail=1
-            fi
-          done
-          exit $fail
-
-      - name: Check frontmatter only uses allowed fields
-        run: |
-          fail=0
-          allowed="name|description|license|compatibility|metadata|allowed-tools"
-          for dir in skills/*/; do
-            name=$(basename "$dir")
-            skill_file="$dir/SKILL.md"
-            # extract frontmatter block between first two --- lines
-            fm=$(awk '/^---$/{c++; if(c==2) exit} c==1 && !/^---$/' "$skill_file")
-            # get top-level keys (lines not starting with whitespace, ending in :)
-            keys=$(echo "$fm" | grep -E '^[a-zA-Z_-]+:' | sed 's/:.*//')
-            for key in $keys; do
-              if ! echo "$key" | grep -qE "^($allowed)$"; then
-                echo "::error::skills/$name/SKILL.md has disallowed frontmatter field '$key' — claude.ai only accepts: name, description, license, compatibility, metadata, allowed-tools"
-                fail=1
-              fi
-            done
-          done
-          exit $fail
-
-      - name: Check skill name isn't a reserved word
-        run: |
-          fail=0
-          for dir in skills/*/; do
-            name=$(basename "$dir")
-            skill_name=$(grep -m1 '^name:' "$dir/SKILL.md" | sed 's/name: *//')
-            if echo "$skill_name" | grep -qiw "claude"; then
-              echo "::error::skills/$name has name '$skill_name' containing the reserved word 'claude' — claude.ai will reject this on upload"
-              fail=1
-            fi
-          done
-          exit $fail
-
-      - name: Check every skill folder has a matching zip in downloads/
-        run: |
-          fail=0
-          for dir in skills/*/; do
-            name=$(basename "$dir")
-            if [ ! -f "downloads/$name.zip" ]; then
-              echo "::error::skills/$name has no matching downloads/$name.zip"
-              fail=1
-            fi
-          done
-          exit $fail
-
-      - name: Check every zip in downloads/ has a matching skill folder
-        run: |
-          fail=0
-          for zip in downloads/*.zip; do
-            name=$(basename "$zip" .zip)
-            if [ ! -d "skills/$name" ]; then
-              echo "::error::downloads/$name.zip has no matching skills/$name folder — orphaned zip"
-              fail=1
-            fi
-          done
-          exit $fail
-
-      - name: Check zip contents match the skill folder
-        run: |
-          fail=0
-          for dir in skills/*/; do
-            name=$(basename "$dir")
-            zip="downloads/$name.zip"
-            [ -f "$zip" ] || continue
-            tmp=$(mktemp -d)
-            unzip -q "$zip" -d "$tmp"
-            if ! diff -rq "$dir" "$tmp" > /dev/null 2>&1; then
-              echo "::error::downloads/$name.zip contents don't match skills/$name — re-zip needed"
-              fail=1
-            fi
-            rm -rf "$tmp"
-          done
-          exit $fail
-
-      - name: Check README references every skill
-        run: |
-          fail=0
-          for dir in skills/*/; do
-            name=$(basename "$dir")
-            if ! grep -q "skills/$name)" README.md; then
-              echo "::error::skills/$name is not linked in README.md — add it to the relevant category table"
-              fail=1
-            fi
-          done
-          exit $fail
-
-      - name: Check catalog.json includes every skill
-        run: |
-          fail=0
-          if [ -f catalog.json ]; then
-            for dir in skills/*/; do
-              name=$(basename "$dir")
-              if ! python3 -c "import json,sys; d=json.load(open('catalog.json')); sys.exit(0 if any(s['name']=='$name' for s in d['skills']) else 1)"; then
-                echo "::error::skills/$name is missing from catalog.json"
-                fail=1
-              fi
-            done
+          set -euo pipefail
+          version=$(python3 -c 'import json; print(json.load(open("catalog.json"))["version"])')
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          tag="v$version"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "Release $tag already exists"
+            exit 0
           fi
-          exit $fail
+          sha256sum downloads/*.zip catalog.json > SHA256SUMS
+          gh release create "$tag" --target "$GITHUB_SHA" --title "SkillVault $tag" --generate-notes catalog.json SHA256SUMS downloads/*.zip

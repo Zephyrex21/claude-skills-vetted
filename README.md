@@ -7,7 +7,9 @@
 ![Stars](https://img.shields.io/github/stars/Zephyrex21/claude-skills-vetted?style=flat)
 ![Last Commit](https://img.shields.io/github/last-commit/Zephyrex21/claude-skills-vetted)
 
-A curated, **tested** collection of Claude Skills — vetted, trimmed, and confirmed to work in **claude.ai chat** (not just Claude Code).
+A curated collection of 43 AI agent skills, with explicit Claude compatibility classifications and structurally validated packages for Codex and Google Antigravity. Runtime verification on each platform is tracked separately.
+
+Explore the [catalog](catalog.json), [platform installation guide](PLATFORMS.md), and [contributors](CONTRIBUTORS.md). The searchable website is built from this catalog.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the vetting checklist, [SECURITY.md](SECURITY.md) for how we handle unsafe skills, [FAQ.md](FAQ.md) for common questions, and [CHANGELOG.md](CHANGELOG.md) for version history.
 
@@ -32,7 +34,7 @@ This repo exists to fix both problems:
 - Every skill here has been **read in full**, not just linked.
 - Every skill has been **trimmed** of Claude-Code-only dependencies and bloat (one skill went from 1.4MB → 95KB by dropping 17 irrelevant language guides).
 - Every skill's frontmatter has been **checked against claude.ai's upload requirements** (only `name`, `description`, `license`, `compatibility`, `metadata`, `allowed-tools` are allowed — extra fields like `version`/`author`/`tags` will reject the upload).
-- Every skill is labeled by **where it actually works**.
+- Every skill is labeled with its curated Claude compatibility classification. Codex and Antigravity labels describe package format validation, not runtime testing.
 
 ## How to use a skill
 
@@ -164,6 +166,8 @@ This repo exists to fix both problems:
 - **~230 of 240+ skills in `Mindrally/skills`** — a converted-from-Cursor-rules mega-repo covering Kubernetes, Terraform, every cloud provider, every ORM, every testing framework. Only pulled Docker/MongoDB/Supabase since those match this repo's actual stack; the rest is enterprise-infra territory (Kubernetes, multi-cloud IaC) outside scope.
 
 ## Contributing
+
+See [CONTRIBUTORS.md](CONTRIBUTORS.md) for contributor credits and [PLATFORMS.md](PLATFORMS.md) for platform-specific setup and verification limits.
 
 Found a skill that's genuinely useful and works in claude.ai chat (not just Claude Code)? Open a PR with:
 1. The skill folder under `skills/<name>/`

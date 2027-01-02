@@ -4,6 +4,19 @@ All notable changes to this repo are tracked here. Format loosely follows [Keep 
 
 ## [Unreleased]
 
+## [1.3.0] — 2027-01-02
+
+### Added
+- Offline `salary-research` skill contributed by [@codeser](https://github.com/codeser) in [PR #1](https://github.com/Zephyrex21/claude-skills-vetted/pull/1), bringing the collection to 43 skills.
+- Contributor recognition, searchable static skill catalog, and free GitHub Pages deployment workflow.
+- Codex and Google Antigravity installation guidance and format-validation metadata (runtime verification remains outstanding).
+- Versioned GitHub release workflow with SHA-256 download checksums.
+
+### Fixed
+- Corrected the manifest names of `langchain-agents` and `pinecone-rag` to match their directories; refreshed their ZIPs.
+- Added strict catalog, manifest, and ZIP safety checks plus validator regression tests.
+- Clarified the difference between curated compatibility classifications, format validation, and actual runtime testing.
+
 ## [1.2.0] — 2026-08-09
 
 ### Added — 10 new skills (32 → 42)

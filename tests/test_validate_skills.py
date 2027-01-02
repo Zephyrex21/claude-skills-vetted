@@ -1,0 +1,48 @@
+import tempfile
+import unittest
+import zipfile
+from pathlib import Path
+from scripts.validate_skills import check_archive, read_manifest, validate
+
+
+class ValidatorTests(unittest.TestCase):
+    def test_repository(self):
+        self.assertGreater(validate(), 0)
+
+    def test_invalid_manifest(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp)/'SKILL.md'
+            for text in (
+                '---\nname: wrong\ndescription: test\n---\nbody',
+                '---\nname: good\nname: good\ndescription: test\n---\nbody',
+                '---\nname: good\ndescription: test\nversion: 1\n---\nbody',
+            ):
+                p.write_text(text)
+                with self.assertRaises(ValueError):
+                    read_manifest(p, 'good')
+
+    def test_archive_rejects_unsafe_or_mismatched(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            folder = root/'sample'
+            folder.mkdir()
+            (folder/'SKILL.md').write_text('good')
+            z = root/'sample.zip'
+            for entries in (
+                [('SKILL.md', 'evil')],
+                [('../escape', 'bad'), ('SKILL.md', 'good')],
+                [('SKILL.md', 'good'), ('skill.md', 'good')],
+                [('SKILL.md', 'good'), ('extra', 'bad')],
+            ):
+                with zipfile.ZipFile(z, 'w') as archive:
+                    for name, value in entries:
+                        archive.writestr(name, value)
+                with self.assertRaises(ValueError):
+                    check_archive(z, folder)
+            with zipfile.ZipFile(z, 'w') as archive:
+                archive.writestr('SKILL.md', 'good')
+            check_archive(z, folder)
+
+
+if __name__ == '__main__':
+    unittest.main()

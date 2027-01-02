@@ -1,6 +1,6 @@
 {
   "repo": "claude-skills-vetted",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "skill_count": 43,
   "generated_note": "Structured index of all skills in this repo. compatibility: green = works fully in claude.ai chat, yellow = core guidance works but some sections need Claude Code, blue = Claude Code only.",
   "skills": [
@@ -12,7 +12,11 @@
       "source_repo": "wshobson/agents",
       "source_url": "https://github.com/wshobson/agents",
       "license": "MIT",
-      "download": "downloads/auth-implementation-patterns.zip"
+      "download": "downloads/auth-implementation-patterns.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "brainstorming",
@@ -22,7 +26,11 @@
       "source_repo": "obra/superpowers",
       "source_url": "https://github.com/obra/superpowers",
       "license": "MIT",
-      "download": "downloads/brainstorming.zip"
+      "download": "downloads/brainstorming.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "ci-cd-pipelines",
@@ -32,7 +40,11 @@
       "source_repo": "compufreq/claude-skills",
       "source_url": "https://github.com/compufreq/claude-skills",
       "license": "CC-BY-NC-SA-4.0",
-      "download": "downloads/ci-cd-pipelines.zip"
+      "download": "downloads/ci-cd-pipelines.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "clip",
@@ -42,7 +54,11 @@
       "source_repo": "Orchestra-Research/AI-Research-SKILLs",
       "source_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
       "license": "MIT",
-      "download": "downloads/clip.zip"
+      "download": "downloads/clip.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "code-review-skill",
@@ -52,7 +68,11 @@
       "source_repo": "awesome-skills/code-review-skill",
       "source_url": "https://github.com/awesome-skills/code-review-skill",
       "license": "MIT",
-      "download": "downloads/code-review-skill.zip"
+      "download": "downloads/code-review-skill.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "cover-letter-generator",
@@ -62,7 +82,11 @@
       "source_repo": "Paramchoudhary/ResumeSkills",
       "source_url": "https://github.com/Paramchoudhary/ResumeSkills",
       "license": "MIT",
-      "download": "downloads/cover-letter-generator.zip"
+      "download": "downloads/cover-letter-generator.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "crewai",
@@ -72,17 +96,25 @@
       "source_repo": "Orchestra-Research/AI-Research-SKILLs",
       "source_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
       "license": "MIT",
-      "download": "downloads/crewai.zip"
+      "download": "downloads/crewai.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "design-studio",
-      "description": "Produce thoughtful, high-fidelity design artifacts in HTML \u2014 landing pages, slide decks, interactive prototypes, animated videos, posters, wireframes, and visual explorations. Use whenever the user asks to design, mock up, prototype, visualize, storyboard, or explore UI options \u2014 including phrases l",
+      "description": "Produce thoughtful, high-fidelity design artifacts in HTML — landing pages, slide decks, interactive prototypes, animated videos, posters, wireframes, and visual explorations. Use whenever the user asks to design, mock up, prototype, visualize, storyboard, or explore UI options — including phrases l",
       "category": "Design / frontend",
       "compatibility": "green",
       "source_repo": "jiji262/claude-design-skill",
       "source_url": "https://github.com/jiji262/claude-design-skill",
       "license": "MIT",
-      "download": "downloads/design-studio.zip"
+      "download": "downloads/design-studio.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "docker",
@@ -92,7 +124,11 @@
       "source_repo": "Mindrally/skills",
       "source_url": "https://github.com/Mindrally/skills",
       "license": "Apache-2.0",
-      "download": "downloads/docker.zip"
+      "download": "downloads/docker.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "dspy",
@@ -102,7 +138,11 @@
       "source_repo": "Orchestra-Research/AI-Research-SKILLs",
       "source_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
       "license": "MIT",
-      "download": "downloads/dspy.zip"
+      "download": "downloads/dspy.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "executing-plans",
@@ -112,7 +152,11 @@
       "source_repo": "obra/superpowers",
       "source_url": "https://github.com/obra/superpowers",
       "license": "MIT",
-      "download": "downloads/executing-plans.zip"
+      "download": "downloads/executing-plans.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "instructor",
@@ -122,7 +166,11 @@
       "source_repo": "Orchestra-Research/AI-Research-SKILLs",
       "source_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
       "license": "MIT",
-      "download": "downloads/instructor.zip"
+      "download": "downloads/instructor.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "interview-prep-generator",
@@ -132,7 +180,11 @@
       "source_repo": "Paramchoudhary/ResumeSkills",
       "source_url": "https://github.com/Paramchoudhary/ResumeSkills",
       "license": "MIT",
-      "download": "downloads/interview-prep-generator.zip"
+      "download": "downloads/interview-prep-generator.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "langchain-agents",
@@ -142,7 +194,11 @@
       "source_repo": "Orchestra-Research/AI-Research-SKILLs",
       "source_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
       "license": "MIT",
-      "download": "downloads/langchain-agents.zip"
+      "download": "downloads/langchain-agents.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "langsmith",
@@ -152,7 +208,11 @@
       "source_repo": "Orchestra-Research/AI-Research-SKILLs",
       "source_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
       "license": "MIT",
-      "download": "downloads/langsmith.zip"
+      "download": "downloads/langsmith.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "linkedin-profile-optimizer",
@@ -162,7 +222,11 @@
       "source_repo": "Paramchoudhary/ResumeSkills",
       "source_url": "https://github.com/Paramchoudhary/ResumeSkills",
       "license": "MIT",
-      "download": "downloads/linkedin-profile-optimizer.zip"
+      "download": "downloads/linkedin-profile-optimizer.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "llamaindex",
@@ -172,7 +236,11 @@
       "source_repo": "Orchestra-Research/AI-Research-SKILLs",
       "source_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
       "license": "MIT",
-      "download": "downloads/llamaindex.zip"
+      "download": "downloads/llamaindex.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "mongodb-development",
@@ -182,7 +250,11 @@
       "source_repo": "Mindrally/skills",
       "source_url": "https://github.com/Mindrally/skills",
       "license": "Apache-2.0",
-      "download": "downloads/mongodb-development.zip"
+      "download": "downloads/mongodb-development.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "pinecone-rag",
@@ -192,7 +264,11 @@
       "source_repo": "Orchestra-Research/AI-Research-SKILLs",
       "source_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
       "license": "MIT",
-      "download": "downloads/pinecone-rag.zip"
+      "download": "downloads/pinecone-rag.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "playwright",
@@ -202,7 +278,11 @@
       "source_repo": "full-stack-skills/testing-skills",
       "source_url": "https://github.com/full-stack-skills/testing-skills",
       "license": "Apache-2.0",
-      "download": "downloads/playwright.zip"
+      "download": "downloads/playwright.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "prisma-client-api",
@@ -212,7 +292,11 @@
       "source_repo": "prisma/skills (official)",
       "source_url": "https://github.com/prisma/skills",
       "license": "MIT",
-      "download": "downloads/prisma-client-api.zip"
+      "download": "downloads/prisma-client-api.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "prisma-database-setup",
@@ -222,7 +306,11 @@
       "source_repo": "prisma/skills (official)",
       "source_url": "https://github.com/prisma/skills",
       "license": "MIT",
-      "download": "downloads/prisma-database-setup.zip"
+      "download": "downloads/prisma-database-setup.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "pytest",
@@ -232,7 +320,11 @@
       "source_repo": "full-stack-skills/testing-skills",
       "source_url": "https://github.com/full-stack-skills/testing-skills",
       "license": "Apache-2.0",
-      "download": "downloads/pytest.zip"
+      "download": "downloads/pytest.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "receiving-code-review",
@@ -242,7 +334,11 @@
       "source_repo": "obra/superpowers",
       "source_url": "https://github.com/obra/superpowers",
       "license": "MIT",
-      "download": "downloads/receiving-code-review.zip"
+      "download": "downloads/receiving-code-review.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "requesting-code-review",
@@ -252,7 +348,11 @@
       "source_repo": "obra/superpowers",
       "source_url": "https://github.com/obra/superpowers",
       "license": "MIT",
-      "download": "downloads/requesting-code-review.zip"
+      "download": "downloads/requesting-code-review.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "resume-ats-optimizer",
@@ -262,7 +362,11 @@
       "source_repo": "Paramchoudhary/ResumeSkills",
       "source_url": "https://github.com/Paramchoudhary/ResumeSkills",
       "license": "MIT",
-      "download": "downloads/resume-ats-optimizer.zip"
+      "download": "downloads/resume-ats-optimizer.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "resume-bullet-writer",
@@ -272,7 +376,11 @@
       "source_repo": "Paramchoudhary/ResumeSkills",
       "source_url": "https://github.com/Paramchoudhary/ResumeSkills",
       "license": "MIT",
-      "download": "downloads/resume-bullet-writer.zip"
+      "download": "downloads/resume-bullet-writer.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "resume-formatter",
@@ -282,7 +390,11 @@
       "source_repo": "Paramchoudhary/ResumeSkills",
       "source_url": "https://github.com/Paramchoudhary/ResumeSkills",
       "license": "MIT",
-      "download": "downloads/resume-formatter.zip"
+      "download": "downloads/resume-formatter.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "resume-tailor",
@@ -292,7 +404,11 @@
       "source_repo": "Paramchoudhary/ResumeSkills",
       "source_url": "https://github.com/Paramchoudhary/ResumeSkills",
       "license": "MIT",
-      "download": "downloads/resume-tailor.zip"
+      "download": "downloads/resume-tailor.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "salary-research",
@@ -302,7 +418,11 @@
       "source_repo": "thejobsapi/skills",
       "source_url": "https://github.com/thejobsapi/skills/tree/main/skills/salary-research",
       "license": "MIT",
-      "download": "downloads/salary-research.zip"
+      "download": "downloads/salary-research.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "secrets-management",
@@ -312,7 +432,11 @@
       "source_repo": "wshobson/agents",
       "source_url": "https://github.com/wshobson/agents",
       "license": "MIT",
-      "download": "downloads/secrets-management.zip"
+      "download": "downloads/secrets-management.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "supabase-development",
@@ -322,7 +446,11 @@
       "source_repo": "Mindrally/skills",
       "source_url": "https://github.com/Mindrally/skills",
       "license": "Apache-2.0",
-      "download": "downloads/supabase-development.zip"
+      "download": "downloads/supabase-development.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "system-design",
@@ -332,7 +460,11 @@
       "source_repo": "git-akki/system-design-skill",
       "source_url": "https://github.com/git-akki/system-design-skill",
       "license": "MIT",
-      "download": "downloads/system-design.zip"
+      "download": "downloads/system-design.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "systematic-debugging",
@@ -342,7 +474,11 @@
       "source_repo": "obra/superpowers",
       "source_url": "https://github.com/obra/superpowers",
       "license": "MIT",
-      "download": "downloads/systematic-debugging.zip"
+      "download": "downloads/systematic-debugging.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "tech-resume-optimizer",
@@ -352,7 +488,11 @@
       "source_repo": "Paramchoudhary/ResumeSkills",
       "source_url": "https://github.com/Paramchoudhary/ResumeSkills",
       "license": "MIT",
-      "download": "downloads/tech-resume-optimizer.zip"
+      "download": "downloads/tech-resume-optimizer.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "test-driven-development",
@@ -362,7 +502,11 @@
       "source_repo": "obra/superpowers",
       "source_url": "https://github.com/obra/superpowers",
       "license": "MIT",
-      "download": "downloads/test-driven-development.zip"
+      "download": "downloads/test-driven-development.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "vercel-react-best-practices",
@@ -372,7 +516,11 @@
       "source_repo": "vercel-labs/agent-skills",
       "source_url": "https://github.com/vercel-labs/agent-skills",
       "license": "MIT",
-      "download": "downloads/vercel-react-best-practices.zip"
+      "download": "downloads/vercel-react-best-practices.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "verification-before-completion",
@@ -382,7 +530,11 @@
       "source_repo": "obra/superpowers",
       "source_url": "https://github.com/obra/superpowers",
       "license": "MIT",
-      "download": "downloads/verification-before-completion.zip"
+      "download": "downloads/verification-before-completion.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "vitest",
@@ -392,7 +544,11 @@
       "source_repo": "full-stack-skills/testing-skills",
       "source_url": "https://github.com/full-stack-skills/testing-skills",
       "license": "Apache-2.0",
-      "download": "downloads/vitest.zip"
+      "download": "downloads/vitest.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "web-design-guidelines",
@@ -402,7 +558,11 @@
       "source_repo": "vercel-labs/agent-skills",
       "source_url": "https://github.com/vercel-labs/agent-skills",
       "license": "MIT",
-      "download": "downloads/web-design-guidelines.zip"
+      "download": "downloads/web-design-guidelines.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "whisper",
@@ -412,7 +572,11 @@
       "source_repo": "Orchestra-Research/AI-Research-SKILLs",
       "source_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
       "license": "MIT",
-      "download": "downloads/whisper.zip"
+      "download": "downloads/whisper.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "writing-plans",
@@ -422,7 +586,11 @@
       "source_repo": "obra/superpowers",
       "source_url": "https://github.com/obra/superpowers",
       "license": "MIT",
-      "download": "downloads/writing-plans.zip"
+      "download": "downloads/writing-plans.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     },
     {
       "name": "writing-skills",
@@ -432,7 +600,15 @@
       "source_repo": "obra/superpowers",
       "source_url": "https://github.com/obra/superpowers",
       "license": "MIT",
-      "download": "downloads/writing-skills.zip"
+      "download": "downloads/writing-skills.zip",
+      "platforms": {
+        "codex": "format-validated",
+        "antigravity": "format-validated"
+      }
     }
-  ]
+  ],
+  "platform_status_legend": {
+    "format-validated": "Manifest and package structure validated; platform runtime not tested.",
+    "runtime-verified": "Documented platform execution evidence exists."
+  }
 }
