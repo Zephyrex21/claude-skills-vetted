@@ -21,6 +21,25 @@ class ValidatorTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     read_manifest(p, 'good')
 
+    def test_windows_archive_names(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            folder = root/'sample'
+            folder.mkdir()
+            z = root/'sample.zip'
+            # Keep nonportable filenames inside the ZIP so this runs on Windows too.
+            for name in ('NUL.txt', 'docs/aux.md', 'Com1/examples.md', 'lpt².log',
+                         'notes.', 'docs /a.md', 'a?.md'):
+                with self.subTest(name=name):
+                    with zipfile.ZipFile(z, 'w') as archive:
+                        archive.writestr(name, 'example')
+                    with self.assertRaisesRegex(ValueError, 'Windows'):
+                        check_archive(z, folder)
+            (folder/'console.md').write_text('example')
+            with zipfile.ZipFile(z, 'w') as archive:
+                archive.writestr('console.md', 'example')
+            check_archive(z, folder)
+
     def test_archive_rejects_unsafe_or_mismatched(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
