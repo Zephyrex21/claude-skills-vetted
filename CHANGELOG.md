@@ -4,6 +4,12 @@ All notable changes to this repo are tracked here. Format loosely follows [Keep 
 
 ## [Unreleased]
 
+### Added
+- Responsive catalog redesign with persistent dual themes, animated hero, lightweight native WebGL graph with static fallback, skill detail dialogs, sorting and keyboard search.
+
+### Fixed
+- Windows-incompatible ZIP path checks contributed by [@codeser](https://github.com/codeser) in [PR #3](https://github.com/Zephyrex21/claude-skills-vetted/pull/3).
+
 ## [1.3.0] — 2027-01-02
 
 ### Added
